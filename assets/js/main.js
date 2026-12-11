@@ -406,10 +406,10 @@ document.addEventListener('DOMContentLoaded', () => {
   filterBtns.forEach(btn => {
     btn.addEventListener('click', () => {
       filterBtns.forEach(b => {
-        b.classList.remove('bg-[#24875b]', 'border-[#24875b]', 'text-white');
+        b.classList.remove('is-active', 'bg-[#24875b]', 'border-[#24875b]', 'text-white');
         b.classList.add('bg-white/5', 'border-white/10', 'text-gray-400');
       });
-      btn.classList.add('bg-[#24875b]', 'border-[#24875b]', 'text-white');
+      btn.classList.add('is-active', 'bg-[#24875b]', 'border-[#24875b]', 'text-white');
       btn.classList.remove('bg-white/5', 'border-white/10', 'text-gray-400');
       renderProjects(btn.dataset.filter);
     });
@@ -935,10 +935,10 @@ document.addEventListener('DOMContentLoaded', () => {
   serviceChips.forEach(chip => {
     chip.addEventListener('click', () => {
       serviceChips.forEach(c => {
-        c.classList.remove('bg-[#24875b]', 'border-[#24875b]', 'text-white');
+        c.classList.remove('is-active', 'bg-[#24875b]', 'border-[#24875b]', 'text-white');
         c.classList.add('bg-white/5', 'border-white/10', 'text-gray-400');
       });
-      chip.classList.add('bg-[#24875b]', 'border-[#24875b]', 'text-white');
+      chip.classList.add('is-active', 'bg-[#24875b]', 'border-[#24875b]', 'text-white');
       chip.classList.remove('bg-white/5', 'border-white/10', 'text-gray-400');
       if (cfServiceInput) {
         cfServiceInput.value = chip.dataset.service || chip.textContent.trim();

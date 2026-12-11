@@ -362,3 +362,31 @@ body.light-mode #page-loader .loader-subtitle {
 body.light-mode #page-loader .loader-track {
   background-color: rgba(17, 24, 39, 0.1) !important;
 }
+
+/* =========================================================================
+   FILTER BUTTONS & CONTACT SERVICE CHIPS (CLEAR READABILITY IN ALL STATES)
+   ========================================================================= */
+.project-filter-btn:not(.is-active):hover,
+.service-chip:not(.is-active):hover {
+  border-color: #24875b !important;
+  color: #34d399 !important;
+  background-color: rgba(36, 135, 91, 0.1) !important;
+}
+
+body.light-mode .project-filter-btn:not(.is-active):hover,
+body.light-mode .service-chip:not(.is-active):hover {
+  color: #24875b !important;
+  background-color: rgba(36, 135, 91, 0.08) !important;
+}
+
+.project-filter-btn.is-active,
+.project-filter-btn.is-active:hover,
+.project-filter-btn.is-active:focus,
+.service-chip.is-active,
+.service-chip.is-active:hover,
+.service-chip.is-active:focus {
+  background-color: #24875b !important;
+  border-color: #24875b !important;
+  color: #ffffff !important;
+  box-shadow: 0 6px 18px rgba(36, 135, 91, 0.35);
+}

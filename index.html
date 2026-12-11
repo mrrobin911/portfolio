@@ -35,7 +35,7 @@
   </script>
 
   <!-- Custom Styles -->
-  <link rel="stylesheet" href="assets/css/style.css?v=11" />
+  <link rel="stylesheet" href="assets/css/style.css?v=12" />
 </head>
 <body class="bg-[#050505] text-white selection:bg-[#24875b] selection:text-white flex flex-col min-h-screen relative">
 
@@ -649,9 +649,9 @@
 
           <!-- Filter Buttons + Owner Controls -->
           <div class="flex flex-wrap items-center justify-center md:justify-end gap-2">
-            <button type="button" id="filter-all-btn" class="project-filter-btn px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all border bg-[#24875b] border-[#24875b] text-white cursor-pointer" data-filter="All">All (2)</button>
-            <button type="button" class="project-filter-btn px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all border bg-white/5 border-white/10 text-gray-400 hover:text-[#24875b] cursor-pointer" data-filter="PHP">Full-Stack &amp; PHP</button>
-            <button type="button" class="project-filter-btn px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all border bg-white/5 border-white/10 text-gray-400 hover:text-[#24875b] cursor-pointer" data-filter="Frontend">Frontend &amp; JS</button>
+            <button type="button" id="filter-all-btn" class="project-filter-btn is-active px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all border bg-[#24875b] border-[#24875b] text-white cursor-pointer" data-filter="All">All (2)</button>
+            <button type="button" class="project-filter-btn px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all border bg-white/5 border-white/10 text-gray-400 cursor-pointer" data-filter="PHP">Full-Stack &amp; PHP</button>
+            <button type="button" class="project-filter-btn px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all border bg-white/5 border-white/10 text-gray-400 cursor-pointer" data-filter="Frontend">Frontend &amp; JS</button>
 
             <!-- Owner Add Project, Visitor Log & Logout (Hidden until logged in) -->
             <button type="button" id="add-project-open-btn" class="hidden px-4 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest bg-[#24875b] text-white hover:opacity-90 transition-all cursor-pointer flex items-center gap-1.5 shadow-lg">
@@ -824,12 +824,12 @@
                 </label>
                 <input id="cf-service" type="hidden" value="Full-Stack Website" />
                 <div class="flex flex-wrap gap-2" id="service-chips">
-                  <button type="button" data-service="Full-Stack Website" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-[#24875b] border-[#24875b] text-white transition-all cursor-pointer">Full-Stack Website</button>
-                  <button type="button" data-service="E-Commerce Store" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer">E-Commerce Store</button>
-                  <button type="button" data-service="Business / Portfolio Website" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer">Business / Portfolio</button>
-                  <button type="button" data-service="Admin Panel & Database" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer">Admin Panel &amp; DB</button>
-                  <button type="button" data-service="Website Redesign / Bug Fix" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer">Redesign / Bug Fix</button>
-                  <button type="button" data-service="Other" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer">Other</button>
+                  <button type="button" data-service="Full-Stack Website" class="service-chip is-active px-4 py-2 rounded-full text-xs font-bold border bg-[#24875b] border-[#24875b] text-white transition-all cursor-pointer">Full-Stack Website</button>
+                  <button type="button" data-service="E-Commerce Store" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 transition-all cursor-pointer">E-Commerce Store</button>
+                  <button type="button" data-service="Business / Portfolio Website" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 transition-all cursor-pointer">Business / Portfolio</button>
+                  <button type="button" data-service="Admin Panel & Database" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 transition-all cursor-pointer">Admin Panel &amp; DB</button>
+                  <button type="button" data-service="Website Redesign / Bug Fix" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 transition-all cursor-pointer">Redesign / Bug Fix</button>
+                  <button type="button" data-service="Other" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 transition-all cursor-pointer">Other</button>
                 </div>
               </div>
 
