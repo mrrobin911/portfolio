@@ -10,12 +10,12 @@ Zero heavy frameworks, zero runtime dependencies, and zero build steps required 
 - **Brand / Studio:** AbhayVerse
 - **Name:** Abhay Singh
 - **Location:** Lucknow, Uttar Pradesh, India
-- **Education:** Diploma in Computer Science & Engineering (Completed 2026), Mahamaya Polytechnic of Information Technology (BTEUP)
+- **Education:** Diploma in Computer Science & Engineering (Completed), Mahamaya Polytechnic of Information Technology (BTEUP)
 - **Current Position:** Full Stack Developer Intern (6 Months) at **DigiCoders Technologies Pvt. Ltd., Lucknow**
 - **Core Skills:** PHP 8+, Laravel 12, MySQL, JavaScript (ES2+), HTML5, CSS3, Tailwind CSS, Bootstrap 5, Git/GitHub
 - **Direct Email:** [abhayyverse@gmail.com](mailto:abhayyverse@gmail.com)
 - **WhatsApp:** [+91 8423650158](https://wa.me/918423650158)
-- **GitHub:** [github.com/abhayyverse](https://github.com/abhayyverse)
+- **GitHub:** [github.com/mrrobin911](https://github.com/mrrobin911)
 - **LinkedIn:** [linkedin.com/in/abhayyverse](https://linkedin.com/in/abhayyverse)
 
 ---
@@ -36,7 +36,7 @@ Zero heavy frameworks, zero runtime dependencies, and zero build steps required 
 3. **Stats Counter Strip:**
    - 6+ Months DigiCoders Internship
    - 2+ Featured Projects Delivered
-   - 2026 Diploma in Computer Science (BTEUP)
+   - Diploma in Computer Science (BTEUP)
    - 24-Hour Guaranteed Response
 
 4. **About Me (`#about`):**
@@ -44,17 +44,17 @@ Zero heavy frameworks, zero runtime dependencies, and zero build steps required 
    - **Interactive Live Code Card:** Interactive tabs switching between PHP Controller, Laravel Routes, and JavaScript Developer objects.
 
 5. **🎓 Dedicated Education Module (`#education`):**
-   - **Diploma in Computer Science & Engineering (2023–2026):** Mahamaya Polytechnic of Information Technology, Siddharth Nagar *(Board of Technical Education Uttar Pradesh - BTEUP)*.
-   - **Senior Secondary (Class XII, 2023):** L.P.N.I.C, Pandiya Khas, Basti, U.P. *(Science & Mathematics)*.
-   - **High School Examination (Class X, 2021):** L.P.N.I.C, Pandiya Khas, Basti, U.P.
+   - **Diploma in Computer Science & Engineering:** Mahamaya Polytechnic of Information Technology, Siddharth Nagar *(Board of Technical Education Uttar Pradesh - BTEUP)*.
+   - **Senior Secondary (Class XII):** L.P.N.I.C, Pandiya Khas, Basti, U.P. *(Science & Mathematics)*.
+   - **High School Examination (Class X):** L.P.N.I.C, Pandiya Khas, Basti, U.P.
    - **PHP Web Development Summer Industrial Training (45 Days):** DigiCoders Technologies Pvt. Ltd., Lucknow.
 
 6. **Technical Skills Matrix (`#skills`):**
    - Categorized into *Backend & Core*, *Frontend & UI*, *Databases & Modeling*, and *Tools & Workflow* with percentage indicators and glowing hover states.
 
 7. **Work Experience Timeline (`#experience`):**
-   - **Full Stack Developer Intern:** DigiCoders Technologies Pvt. Ltd., Lucknow (July 2026 – Present).
-   - **Freelance Web Developer:** Independent Client Engagements (2024 – Present).
+   - **Full Stack Developer Intern:** DigiCoders Technologies Pvt. Ltd., Lucknow.
+   - **Freelance Web Developer:** Independent Client Engagements.
 
 8. **Featured Projects Catalog (`#projects`):**
    - 2 Flagship Projects: Food Delivery Web Application & DesiKart Modern E-Commerce Platform.
@@ -119,3 +119,7 @@ From inside this directory, run any static server:
 python -m http.server 3000
 ```
 Then visit **`http://localhost:3000`** in your browser.
+
+
+<!-- project add password -->
+Abhay@2026

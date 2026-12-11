@@ -1,943 +1,545 @@
 <!DOCTYPE html>
-<html lang="en" class="scroll-smooth light">
+<html lang="en" class="scroll-smooth">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>AbhayVerse — Abhay Singh | Full Stack PHP &amp; Laravel Developer</title>
-  
-  <meta name="description" content="AbhayVerse — Portfolio of Abhay Singh, Full Stack PHP & Laravel Developer. Diploma in Computer Science (Completed 2026), Intern at DigiCoders Technologies Pvt Ltd.">
-  <meta name="keywords" content="Abhay Singh, Full Stack Developer, PHP Developer, Laravel Developer, MySQL, Lucknow, DigiCoders Technologies, Portfolio, Web Developer India">
-  <meta name="author" content="Abhay Singh">
-  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>AbhayVerse | Abhay Singh — Full Stack PHP &amp; Laravel Developer</title>
+  <meta name="description" content="AbhayVerse — Portfolio of Abhay Singh, a Full Stack PHP & Laravel Developer building fast, clean, and user-friendly web applications." />
+  <meta name="author" content="Abhay Singh" />
+  <link rel="icon" type="image/svg+xml" href="assets/img/favicon.svg?v=8" />
 
-  <!-- Google Fonts: Outfit & Fira Code -->
+  <!-- Google Fonts: Plus Jakarta Sans & JetBrains Mono -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;500;600&family=Outfit:wght@300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
 
-  <!-- Tailwind CSS CDN (For Utility Styling) -->
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" />
+
+  <!-- Tailwind CSS -->
   <script src="https://cdn.tailwindcss.com"></script>
   <script>
     tailwind.config = {
-      darkMode: 'class',
       theme: {
         extend: {
-          colors: {
-            accent: '#1d4ed8',
-            'accent-blue': '#2563eb',
-            'accent-navy': '#1d4ed8',
-            'accent-amber': '#f59e0b',
-            'accent-rose': '#f43f5e',
-            muted: '#64748b'
-          },
           fontFamily: {
-            sans: ['Outfit', 'sans-serif'],
-            mono: ['Fira Code', 'monospace']
+            sans: ['"Plus Jakarta Sans"', 'ui-sans-serif', 'system-ui', 'sans-serif'],
+            mono: ['"JetBrains Mono"', 'ui-monospace', 'SFMono-Regular', 'monospace']
+          },
+          colors: {
+            emeraldAccent: '#24875b'
           }
         }
       }
     }
   </script>
 
-  <!-- FontAwesome 6 Icons -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
-
-  <!-- Custom Stylesheet (100% Gradient-Free Solid Palette: Obsidian Dark + Pure Light) -->
-  <link rel="stylesheet" href="assets/css/style.css">
+  <!-- Custom Styles -->
+  <link rel="stylesheet" href="assets/css/style.css?v=11" />
 </head>
-<body class="selection:bg-blue-600/20 selection:text-blue-900 dark:selection:text-blue-200">
+<body class="bg-[#050505] text-white selection:bg-[#24875b] selection:text-white flex flex-col min-h-screen relative">
 
-  <!-- ========================================================================= -->
-  <!-- HIGH-PERFORMANCE PROFESSIONAL PRELOADER -->
-  <!-- ========================================================================= -->
-  <div id="preloader" class="fixed inset-0 z-[99999] bg-black flex flex-col items-center justify-center select-none">
-    <div class="relative flex flex-col items-center max-w-sm px-6 text-center">
-      <!-- Glowing Animated Monogram -->
-      <div class="relative mb-6">
-        <div class="w-20 h-20 rounded-2xl bg-neutral-900 border border-blue-600/40 flex items-center justify-center shadow-2xl shadow-blue-600/25 relative overflow-hidden group">
-          <span class="text-2xl font-black text-white tracking-wider font-mono">AV</span>
-          <!-- Spinning radar border glow -->
-          <div class="preloader-spinner absolute inset-0 rounded-2xl border-2 border-blue-500 border-t-transparent"></div>
+  <!-- ======================================================================= -->
+  <!-- 0. 1.5-SECOND PAGE LOADER                                               -->
+  <!-- ======================================================================= -->
+  <div id="page-loader" class="fixed inset-0 z-[200] bg-[#050505] flex flex-col items-center justify-center px-6">
+    <div class="absolute w-72 h-72 rounded-full bg-[#24875b]/15 blur-[110px] pointer-events-none"></div>
+
+    <div class="relative flex flex-col items-center text-center z-10">
+      <!-- Concentric Spinning Emerald Rings + AV Monogram -->
+      <div class="relative w-24 h-24 flex items-center justify-center mb-6">
+        <div class="loader-ring-outer absolute inset-0 rounded-full border-2 border-transparent border-t-[#24875b] border-r-[#24875b]/40"></div>
+        <div class="loader-ring-inner absolute inset-2.5 rounded-full border-2 border-transparent border-b-[#24875b] border-l-[#24875b]/30"></div>
+        <div class="w-14 h-14 rounded-2xl bg-[#0d1110] border border-[#24875b]/40 flex items-center justify-center shadow-[0_0_25px_rgba(36,135,91,0.3)]">
+          <span class="loader-monogram font-black text-xl tracking-tight text-white">
+            A<span class="text-[#24875b]">V</span>
+          </span>
         </div>
       </div>
 
-      <!-- Brand & Typing Subtitle -->
-      <h2 class="text-xl sm:text-2xl font-black tracking-tight text-white mb-2">
-        Abhay<span class="text-blue-400">Verse</span>
+      <!-- Brand Title -->
+      <h2 class="loader-title text-2xl sm:text-3xl font-black tracking-tight text-white">
+        Abhay<span class="text-[#24875b]">Verse</span>
       </h2>
-      <p id="preloader-status" class="text-xs font-mono text-slate-400 tracking-wider h-5">
-        $ initializing portfolio...
+      <p class="loader-subtitle text-[10px] font-mono uppercase tracking-[0.35em] text-gray-400 mt-1.5">
+        Initializing Portfolio
       </p>
 
-      <!-- Sleek Progress Bar -->
-      <div class="w-48 sm:w-56 h-1.5 bg-neutral-900 rounded-full overflow-hidden mt-5 border border-white/10">
-        <div id="preloader-bar" class="h-full bg-blue-600 w-0 transition-all duration-150 ease-out"></div>
+      <!-- 3s Progress Bar & Percentage -->
+      <div class="w-56 sm:w-64 mt-6">
+        <div class="h-1.5 w-full rounded-full bg-white/10 overflow-hidden loader-track">
+          <div id="loader-progress-bar" class="h-full w-0 rounded-full bg-gradient-to-r from-[#1a6644] via-[#24875b] to-[#34d399] shadow-[0_0_12px_rgba(36,135,91,0.8)]"></div>
+        </div>
+        <div class="flex items-center justify-between mt-2 text-[10px] font-mono text-gray-400 loader-subtitle">
+          <span>Loading experience...</span>
+          <span id="loader-percent" class="text-[#24875b] font-bold">0%</span>
+        </div>
       </div>
-      <span id="preloader-percent" class="text-[11px] font-mono text-blue-400 mt-2">0%</span>
     </div>
   </div>
 
-  <!-- Scroll Progress Indicator -->
-  <div id="scroll-progress"></div>
-
-  <!-- ========================================================================= -->
-  <!-- NAVIGATION BAR WITH DYNAMIC ACTIVE STATE & THEME TOGGLE -->
-  <!-- ========================================================================= -->
-  <header id="navbar" class="fixed inset-x-0 top-0 z-50 transition-all duration-300">
-    <div class="max-w-7xl mx-auto px-5 md:px-8">
-      <nav class="flex items-center justify-between h-20">
+  <!-- ======================================================================= -->
+  <!-- 1. FLOATING PILL NAVBAR                                                 -->
+  <!-- ======================================================================= -->
+  <header id="main-header" class="fixed top-0 left-0 right-0 z-[60] transition-all duration-300 bg-transparent pt-2">
+    <nav class="max-w-6xl mx-auto px-4 sm:px-6">
+      <div class="flex items-center justify-between h-16">
         
-        <!-- Brand / Identity -->
-        <a href="#home" class="flex items-center gap-3 group">
-          <span class="grid h-11 w-11 place-items-center rounded-xl bg-blue-600 text-white font-black text-lg shadow-lg shadow-blue-600/25 group-hover:opacity-90 transition-opacity">
-            AV
-          </span>
-          <div class="flex flex-col">
-            <span class="font-extrabold text-xl tracking-tight heading-text group-hover:text-blue-600 dark:group-hover:text-blue-400 transition-colors">
-              Abhay<span class="text-blue-600 dark:text-blue-400">Verse</span>
-            </span>
-            <span class="text-[11px] font-mono muted-text tracking-wider uppercase">Full Stack Developer</span>
+        <!-- Brand Avatar & AbhayVerse Logo -->
+        <a href="#home" class="flex items-center gap-2.5 group">
+          <div class="h-10 w-10 rounded-full overflow-hidden border-2 border-[#24875b]/60 group-hover:border-[#24875b] transition-all shadow-md shrink-0">
+            <img src="assets/img/profile.jpg" alt="Abhay Singh" class="h-full w-full object-cover" />
           </div>
+          <span class="font-black tracking-tight text-sm sm:text-base text-white group-hover:text-[#24875b] transition-colors">
+            Abhay<span class="text-[#24875b]">Verse</span>
+          </span>
         </a>
 
-        <!-- Desktop Navigation Links (All with Scroll-Spy Active Indicator) -->
-        <ul class="hidden xl:flex items-center gap-1 glass px-4 py-2 rounded-full text-xs font-semibold">
-          <li><a href="#home" class="nav-link px-3.5 py-1.5 rounded-full">Home</a></li>
-          <li><a href="#about" class="nav-link px-3.5 py-1.5 rounded-full">About</a></li>
-          <li><a href="#education" class="nav-link px-3.5 py-1.5 rounded-full">Education</a></li>
-          <li><a href="#skills" class="nav-link px-3.5 py-1.5 rounded-full">Skills</a></li>
-          <li><a href="#experience" class="nav-link px-3.5 py-1.5 rounded-full">Experience</a></li>
-          <li><a href="#projects" class="nav-link px-3.5 py-1.5 rounded-full">Projects</a></li>
-          <li><a href="#services" class="nav-link px-3.5 py-1.5 rounded-full">Services</a></li>
-          <li><a href="#contact" class="nav-link px-3.5 py-1.5 rounded-full">Contact</a></li>
-        </ul>
-
-        <!-- Action CTAs: Theme Toggle & Resume -->
-        <div class="flex items-center gap-3">
-          
-          <!-- Theme Switcher Toggle Button -->
-          <button class="theme-toggle-btn" title="Toggle Light / Dark Mode" aria-label="Toggle Theme">
-            <i class="fa-solid fa-moon text-slate-700"></i>
-          </button>
-
-          <a href="assets/resume.pdf" download="Abhay_Singh_Resume.pdf" class="hidden sm:inline-flex items-center gap-2 px-5 py-2.5 rounded-full bg-blue-600 hover:bg-blue-600 text-white font-bold text-xs shadow-md shadow-blue-600/25 transition-all hover:scale-105">
-            <i class="fa-solid fa-file-arrow-down"></i>
-            <span>Resume</span>
-          </a>
-
-          <button id="mobile-menu-btn" class="xl:hidden grid h-10 w-10 place-items-center rounded-xl glass body-text hover:opacity-80 focus:outline-none" aria-label="Toggle Navigation">
-            <i class="fa-solid fa-bars text-lg"></i>
-          </button>
-        </div>
-      </nav>
-
-      <!-- Mobile Dropdown Drawer -->
-      <div id="mobile-drawer" class="hidden xl:hidden glass rounded-2xl p-5 mb-4 border border-theme space-y-2">
-        <a href="#home" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold body-text hover:bg-black/5 dark:hover:bg-white/5">Home</a>
-        <a href="#about" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold body-text hover:bg-black/5 dark:hover:bg-white/5">About Me</a>
-        <a href="#education" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold body-text hover:bg-black/5 dark:hover:bg-white/5">Education</a>
-        <a href="#skills" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold body-text hover:bg-black/5 dark:hover:bg-white/5">Skills Matrix</a>
-        <a href="#experience" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold body-text hover:bg-black/5 dark:hover:bg-white/5">Work Experience</a>
-        <a href="#projects" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold body-text hover:bg-black/5 dark:hover:bg-white/5">Featured Projects</a>
-        <a href="#services" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold body-text hover:bg-black/5 dark:hover:bg-white/5">Services</a>
-        <a href="#contact" class="mobile-nav-link block px-4 py-2.5 rounded-xl text-sm font-semibold body-text hover:bg-black/5 dark:hover:bg-white/5">Contact Me</a>
-        
-        <div class="pt-3 border-t border-theme flex items-center justify-between gap-3">
-          <button class="theme-toggle-btn w-full flex items-center justify-center gap-2 py-2 rounded-xl text-xs font-semibold">
-            <i class="fa-solid fa-moon"></i> <span>Toggle Dark / Light Theme</span>
-          </button>
-          <a href="assets/resume.pdf" download class="block text-center py-2 px-4 rounded-xl bg-blue-600 text-white font-bold text-xs shrink-0">
-            Resume
+        <!-- Center Pill Navigation -->
+        <div class="nav-pill-container hidden lg:flex lg:items-center lg:gap-1 bg-gray-100/90 backdrop-blur-md rounded-full px-1.5 py-1 border border-white/40 shadow-lg">
+          <a href="#home" class="nav-pill-link active px-4 py-1.5 rounded-full text-[11px] font-bold transition-all duration-300 text-gray-700 hover:text-[#24875b]">Home</a>
+          <a href="#about" class="nav-pill-link px-4 py-1.5 rounded-full text-[11px] font-bold transition-all duration-300 text-gray-700 hover:text-[#24875b]">About Me</a>
+          <a href="#education" class="nav-pill-link px-4 py-1.5 rounded-full text-[11px] font-bold transition-all duration-300 text-gray-700 hover:text-[#24875b]">Education</a>
+          <a href="#experience" class="nav-pill-link px-4 py-1.5 rounded-full text-[11px] font-bold transition-all duration-300 text-gray-700 hover:text-[#24875b]">Experience</a>
+          <a href="#projects" class="nav-pill-link px-4 py-1.5 rounded-full text-[11px] font-bold transition-all duration-300 text-gray-700 hover:text-[#24875b]">Projects</a>
+          <a href="#certifications" class="nav-pill-link px-4 py-1.5 rounded-full text-[11px] font-bold transition-all duration-300 text-gray-700 hover:text-[#24875b]">Certificates</a>
+          <a href="#contact" class="nav-pill-link px-4 py-1.5 rounded-full text-[11px] font-bold transition-all duration-300 text-gray-700 hover:text-[#24875b]">Contact</a>
+          <a href="resume.html" target="_blank" class="px-4 py-1.5 rounded-full text-[11px] font-bold transition-all duration-300 text-gray-700 hover:text-[#24875b] flex items-center gap-1">
+            Resume <i class="fa-solid fa-arrow-up-right-from-square text-[9px]"></i>
           </a>
         </div>
+
+        <!-- Right Theme Toggle, Hire CTA & Mobile Menu -->
+        <div class="flex items-center gap-2.5">
+          <!-- Dark / White Mode Toggle Button -->
+          <button id="theme-toggle-btn" type="button" aria-label="Switch Dark or Light Mode" title="Switch Dark / White Mode"
+                  class="h-10 w-10 rounded-full bg-white/5 border border-white/15 flex items-center justify-center text-white hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer">
+            <i id="theme-toggle-icon" class="fa-solid fa-sun text-sm"></i>
+          </button>
+
+          <a href="#contact" class="hidden sm:inline-flex items-center gap-2 px-5 py-2 rounded-full bg-[#24875b] text-white text-[11px] font-black uppercase tracking-widest hover:scale-105 transition-all shadow-[0_0_20px_rgba(36,135,91,0.4)]">
+            Hire Me
+          </a>
+
+          <button id="mobile-menu-btn" type="button" aria-label="Toggle Menu" class="lg:hidden h-10 w-10 rounded-xl bg-white/10 border border-white/15 flex items-center justify-center text-white hover:border-[#24875b] transition-colors cursor-pointer">
+            <i class="fa-solid fa-bars text-sm"></i>
+          </button>
+        </div>
+
       </div>
-    </div>
+
+      <!-- Mobile Dropdown Menu -->
+      <div id="mobile-menu" class="hidden lg:hidden mt-2 p-4 rounded-3xl bg-[#0a0a0a]/95 backdrop-blur-xl border border-white/10 shadow-2xl space-y-2">
+        <a href="#home" class="mobile-link block px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest text-white hover:bg-[#24875b]/20 hover:text-[#24875b]">Home</a>
+        <a href="#about" class="mobile-link block px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-300 hover:bg-[#24875b]/20 hover:text-[#24875b]">About Me</a>
+        <a href="#education" class="mobile-link block px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-300 hover:bg-[#24875b]/20 hover:text-[#24875b]">Education</a>
+        <a href="#experience" class="mobile-link block px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-300 hover:bg-[#24875b]/20 hover:text-[#24875b]">Experience</a>
+        <a href="#projects" class="mobile-link block px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-300 hover:bg-[#24875b]/20 hover:text-[#24875b]">My Projects</a>
+        <a href="#certifications" class="mobile-link block px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-300 hover:bg-[#24875b]/20 hover:text-[#24875b]">Certificates</a>
+        <a href="#contact" class="mobile-link block px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest text-gray-300 hover:bg-[#24875b]/20 hover:text-[#24875b]">Contact</a>
+        <a href="resume.html" target="_blank" class="mobile-link block px-4 py-2.5 rounded-xl text-xs font-bold uppercase tracking-widest text-[#24875b] hover:bg-[#24875b]/20">Resume CV ↗</a>
+      </div>
+    </nav>
   </header>
 
-  <main class="relative z-10 pt-24">
+  <main class="flex-grow">
 
     <!-- ======================================================================= -->
-    <!-- 1. HERO SECTION -->
+    <!-- 2. HERO SECTION                                                         -->
     <!-- ======================================================================= -->
-    <section id="home" class="min-h-[90vh] flex items-center py-16 sm:py-24 lg:py-28">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12 w-full">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-10 items-center">
-          
-          <!-- Left Hero Text -->
-          <div class="lg:col-span-7 space-y-7 text-center lg:text-left">
-            <div class="inline-flex items-center gap-2.5 px-4 py-2 rounded-full glass border border-blue-600/30 text-xs font-mono text-blue-600 dark:text-blue-400">
-              <span class="h-2 w-2 rounded-full bg-blue-600 animate-ping"></span>
-              <span class="font-bold">DigiCoders Intern • Lucknow, U.P.</span>
-            </div>
+    <section id="home" class="relative min-h-screen bg-[#050505] overflow-hidden flex flex-col justify-center items-center px-4 sm:px-6 pt-20">
+      
+      <!-- Subtle Dot Grid -->
+      <div class="absolute inset-0 opacity-[0.12] pointer-events-none bg-dot-emerald"></div>
 
-            <h1 class="text-4xl sm:text-6xl xl:text-7xl font-extrabold tracking-tight heading-text leading-[1.12]">
-              Hi, I'm <span class="text-accent">Abhay Singh</span>
-              <span class="block text-2xl sm:text-4xl xl:text-5xl font-bold body-text mt-3">
-                <span id="rotating-role" class="text-blue-600 dark:text-blue-400 font-mono">PHP & Laravel Developer</span>
-                <span class="animate-pulse">|</span>
-              </span>
-            </h1>
-
-            <p class="text-base sm:text-lg muted-text max-w-3xl mx-auto lg:mx-0 leading-relaxed">
-              Full Stack Web Developer with practical experience in PHP, Laravel, MySQL, and modern JavaScript. Diploma in Computer Science &amp; Engineering (Completed 2026).
-            </p>
-
-            <!-- Action CTAs -->
-            <div class="flex flex-wrap items-center justify-center lg:justify-start gap-4 pt-2">
-              <a href="#contact" class="btn-primary">
-                <span>Let's Connect</span>
-                <i class="fa-solid fa-arrow-right"></i>
-              </a>
-              <a href="#projects" class="btn-secondary">
-                <i class="fa-solid fa-layer-group text-blue-600 dark:text-blue-400"></i>
-                <span>View Projects</span>
-              </a>
-              <a href="https://wa.me/918423650158" target="_blank" rel="noopener" class="btn-secondary btn-whatsapp">
-                <i class="fa-brands fa-whatsapp text-lg"></i>
-                <span>WhatsApp</span>
-              </a>
-            </div>
-
-            <!-- Social Links & Verification -->
-            <div class="flex items-center justify-center lg:justify-start gap-4 pt-4 text-xs font-mono muted-text">
-              <a href="https://github.com/abhayyverse" target="_blank" rel="noopener" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors flex items-center gap-2">
-                <i class="fa-brands fa-github text-base"></i> GitHub
-              </a>
-              <span>•</span>
-              <a href="https://linkedin.com/in/abhayyverse" target="_blank" rel="noopener" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors flex items-center gap-2">
-                <i class="fa-brands fa-linkedin text-base"></i> LinkedIn
-              </a>
-              <span>•</span>
-              <span class="flex items-center gap-1.5 text-blue-600 dark:text-blue-400 font-semibold">
-                <i class="fa-solid fa-circle-check"></i> Available for Hire
-              </span>
-            </div>
-          </div>
-
-          <!-- Right Hero Visual with Real User Photo & Floating Badges -->
-          <div class="lg:col-span-5 relative flex justify-center">
-            <div class="relative w-full max-w-[22rem] sm:max-w-[24rem]">
-              
-              <!-- Glass Card Frame (Solid, 100% Gradient-Free) -->
-              <div class="glass rounded-3xl p-3 relative overflow-hidden shadow-2xl border border-theme">
-                <div class="relative rounded-2xl overflow-hidden aspect-[5/6] bg-slate-900 group">
-                  <!-- Abhay Singh Real Profile Photo -->
-                  <img src="assets/img/profile.jpg" alt="Abhay Singh - Full Stack Developer" class="w-full h-full object-cover object-center group-hover:scale-105 transition-transform duration-500" onerror="this.src='assets/img/profile.svg'">
-                  
-                  <!-- Solid Bottom Caption -->
-                  <div class="absolute inset-x-0 bottom-0 bg-slate-950/85 backdrop-blur-sm border-t border-slate-800/80 p-4">
-                    <p class="text-white font-bold text-lg">Abhay Singh</p>
-                    <p class="text-xs text-blue-400 font-mono">Full Stack Developer • Lucknow (U.P.)</p>
-                  </div>
-                </div>
-              </div>
-
-              <!-- Floating Badges -->
-              <div class="floating-badge -top-4 -left-6 border-rose-500/30 animate-float">
-                <i class="fa-brands fa-laravel text-rose-500 text-lg"></i>
-                <span>Laravel 12</span>
-              </div>
-
-              <div class="floating-badge top-14 -right-6 border-amber-400/30 animate-float-slow">
-                <i class="fa-brands fa-php text-blue-400 text-lg"></i>
-                <span>PHP 8+</span>
-              </div>
-
-              <div class="floating-badge top-1/2 -left-8 border-amber-400/30 animate-float" style="animation-delay: 2s;">
-                <i class="fa-solid fa-database text-amber-500 dark:text-amber-400 text-base"></i>
-                <span>MySQL</span>
-              </div>
-
-              <div class="floating-badge bottom-16 -right-6 border-blue-600/30 animate-float-slow" style="animation-delay: 1s;">
-                <i class="fa-brands fa-react text-blue-400 text-lg"></i>
-                <span>React.js</span>
-              </div>
-            </div>
-          </div>
-
-        </div>
+      <!-- Giant Cycling Watermark -->
+      <div class="absolute inset-0 flex items-center justify-center z-0 select-none pointer-events-none overflow-hidden">
+        <h1 id="hero-watermark" class="watermark-text text-[20vw] font-black text-white leading-none tracking-tighter text-center opacity-[0.07] transition-all duration-700">
+          ABHAY
+        </h1>
       </div>
-    </section>
 
-    <!-- ======================================================================= -->
-    <!-- STATS COUNTER STRIP -->
-    <!-- ======================================================================= -->
-    <section class="py-14 sm:py-16 border-y border-theme section-alt">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="grid grid-cols-2 lg:grid-cols-4 gap-6 sm:gap-8">
-          
-          <div class="glass p-5 rounded-2xl flex items-center gap-4">
-            <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-blue-600/10 text-blue-600 dark:text-blue-400 text-xl">
-              <i class="fa-solid fa-briefcase"></i>
-            </span>
-            <div>
-              <span class="text-2xl sm:text-3xl font-extrabold heading-text">6+ Months</span>
-              <span class="block text-xs font-mono muted-text mt-0.5">DigiCoders Intern</span>
-            </div>
-          </div>
-
-          <div class="glass p-5 rounded-2xl flex items-center gap-4">
-            <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 text-xl">
-              <i class="fa-solid fa-diagram-project"></i>
-            </span>
-            <div>
-              <span id="dynamic-project-count" class="text-2xl sm:text-3xl font-extrabold heading-text">2+</span>
-              <span class="block text-xs font-mono muted-text mt-0.5">Featured Projects</span>
-            </div>
-          </div>
-
-          <div class="glass p-5 rounded-2xl flex items-center gap-4">
-            <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 text-xl">
-              <i class="fa-solid fa-graduation-cap"></i>
-            </span>
-            <div>
-              <span class="text-2xl sm:text-3xl font-extrabold heading-text">2026</span>
-              <span class="block text-xs font-mono muted-text mt-0.5">Diploma in CS (Completed)</span>
-            </div>
-          </div>
-
-          <div class="glass p-5 rounded-2xl flex items-center gap-4">
-            <span class="grid h-12 w-12 shrink-0 place-items-center rounded-xl bg-blue-600/10 text-blue-600 dark:text-blue-400 text-xl">
-              <i class="fa-solid fa-clock"></i>
-            </span>
-            <div>
-              <span class="text-2xl sm:text-3xl font-extrabold heading-text">24h</span>
-              <span class="block text-xs font-mono muted-text mt-0.5">Response Guarantee</span>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 2. ABOUT ME SECTION WITH LIVE CODE CARD -->
-    <!-- ======================================================================= -->
-    <section id="about" class="py-24 sm:py-32">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 lg:gap-14 items-center">
-          
-          <!-- Left: Interactive Code Card (Clean Dark IDE) -->
-          <div class="lg:col-span-6">
-            <div class="code-card">
-              <div class="code-header">
-                <div class="code-dots">
-                  <span class="code-dot bg-rose-500"></span>
-                  <span class="code-dot bg-amber-500"></span>
-                  <span class="code-dot bg-blue-600"></span>
-                </div>
-                <!-- Language Switch Tabs -->
-                <div class="flex items-center gap-2">
-                  <button class="code-tab-btn active px-3 py-1 rounded text-xs font-mono border-b-2 border-blue-500 text-blue-400" data-lang="php">Controller.php</button>
-                  <button class="code-tab-btn px-3 py-1 rounded text-xs font-mono text-slate-400 hover:text-white" data-lang="laravel">Routes.php</button>
-                  <button class="code-tab-btn px-3 py-1 rounded text-xs font-mono text-slate-400 hover:text-white" data-lang="js">Developer.js</button>
-                </div>
-              </div>
-
-              <pre class="code-body"><code id="code-display">&lt;?php
-<span class="text-blue-400">namespace</span> App\Http\Controllers;
-
-<span class="text-amber-400">class</span> <span class="text-blue-400 font-bold">AbhayController</span> <span class="text-amber-400">extends</span> Controller
-{
-    <span class="text-amber-400">public function</span> <span class="text-blue-400">getProfile</span>(): array
-    {
-        <span class="text-amber-400">return</span> [
-            <span class="text-blue-400">'name'</span>        =&gt; <span class="text-amber-300">'Abhay Singh'</span>,
-            <span class="text-blue-400">'role'</span>        =&gt; <span class="text-amber-300">'Full Stack Developer'</span>,
-            <span class="text-blue-400">'education'</span>   =&gt; <span class="text-amber-300">'Diploma in CS (Completed 2026)'</span>,
-            <span class="text-blue-400">'internship'</span>  =&gt; <span class="text-amber-300">'DigiCoders Technologies'</span>,
-            <span class="text-blue-400">'stack'</span>       =&gt; [<span class="text-amber-300">'PHP 8'</span>, <span class="text-amber-300">'Laravel'</span>, <span class="text-amber-300">'MySQL'</span>, <span class="text-amber-300">'React'</span>],
-            <span class="text-blue-400">'status'</span>      =&gt; <span class="text-amber-300">'Ready for Opportunities'</span>,
-        ];
-    }
-}</code></pre>
-            </div>
-          </div>
-
-          <!-- Right: About Story -->
-          <div class="lg:col-span-6 space-y-6">
-            <div>
-              <span class="text-xs font-mono text-blue-600 dark:text-blue-400 uppercase tracking-widest font-bold">About Me</span>
-              <h2 class="text-3xl sm:text-5xl font-extrabold heading-text mt-2 leading-tight">
-                Crafting Scalable Backends &amp; <span class="text-accent">Clean Code.</span>
-              </h2>
-            </div>
-
-            <p class="body-text text-base leading-relaxed">
-              I am <strong>Abhay Singh</strong>, a passionate <strong>PHP &amp; Laravel Developer</strong> based in Lucknow, Uttar Pradesh. Currently completing my <strong>Diploma in Computer Science &amp; Engineering (2023–2026)</strong> from Mahamaya Polytechnic of Information Technology, Siddharth Nagar (BTEUP), and working as a <strong>Full Stack Developer Intern</strong> at <strong>DigiCoders Technologies Pvt. Ltd., Lucknow</strong>.
-            </p>
-
-            <p class="muted-text text-sm leading-relaxed">
-              My hands-on experience includes engineering full-cycle web applications such as an online Food Delivery platform with live carts and admin panels, as well as responsive e-commerce web applications like DesiKart with interactive product catalogs and client-side carts.
-            </p>
-
-            <!-- Quick Info Cards -->
-            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4 pt-2">
-              <div class="glass p-4 rounded-xl flex items-center gap-3">
-                <span class="h-10 w-10 rounded-lg bg-blue-600/10 text-blue-600 dark:text-blue-400 grid place-items-center text-lg shrink-0">
-                  <i class="fa-solid fa-location-dot"></i>
-                </span>
-                <div>
-                  <span class="block text-xs muted-text">Location</span>
-                  <span class="text-sm font-bold heading-text">Lucknow, Uttar Pradesh</span>
-                </div>
-              </div>
-
-              <div class="glass p-4 rounded-xl flex items-center gap-3">
-                <span class="h-10 w-10 rounded-lg bg-amber-500/10 text-amber-600 dark:text-amber-400 grid place-items-center text-lg shrink-0">
-                  <i class="fa-solid fa-graduation-cap"></i>
-                </span>
-                <div>
-                  <span class="block text-xs muted-text">Education</span>
-                  <span class="text-sm font-bold heading-text">Diploma CS (Completed)</span>
-                </div>
-              </div>
-
-              <div class="glass p-4 rounded-xl flex items-center gap-3">
-                <span class="h-10 w-10 rounded-lg bg-blue-600/10 text-blue-600 dark:text-blue-400 grid place-items-center text-lg shrink-0">
-                  <i class="fa-solid fa-building"></i>
-                </span>
-                <div>
-                  <span class="block text-xs muted-text">Internship</span>
-                  <span class="text-sm font-bold heading-text">DigiCoders Technologies</span>
-                </div>
-              </div>
-
-              <div class="glass p-4 rounded-xl flex items-center gap-3">
-                <span class="h-10 w-10 rounded-lg bg-amber-500/10 text-amber-600 dark:text-amber-400 grid place-items-center text-lg shrink-0">
-                  <i class="fa-solid fa-envelope"></i>
-                </span>
-                <div>
-                  <span class="block text-xs muted-text">Direct Email</span>
-                  <span class="text-sm font-bold heading-text truncate">abhayyverse@gmail.com</span>
-                </div>
-              </div>
-            </div>
-
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 3. EDUCATION MODULE (ACADEMIC QUALIFICATIONS ONLY) -->
-    <!-- ======================================================================= -->
-    <section id="education" class="py-24 sm:py-32 border-t border-theme section-alt">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
+      <!-- 3-Column Hero Grid -->
+      <div class="relative z-10 max-w-7xl w-full grid grid-cols-1 lg:grid-cols-3 items-center gap-6 lg:gap-12">
         
-        <div class="text-center max-w-2xl mx-auto mb-16">
-          <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full text-xs font-mono font-bold bg-blue-600/10 text-blue-600 dark:text-blue-400 border border-blue-600/20 mb-3">
-            <i class="fa-solid fa-graduation-cap"></i> Academic Profile
-          </span>
-          <h2 class="text-3xl sm:text-5xl font-extrabold heading-text">
-            Educational <span class="text-accent">Journey &amp; Qualifications.</span>
-          </h2>
-          <p class="muted-text text-sm sm:text-base mt-4">
-            Formal technical qualification in Computer Science &amp; Engineering alongside secondary and higher secondary school foundation.
-          </p>
+        <!-- Left Column: Role, Simple Bio & Socials -->
+        <div class="flex flex-col gap-6 order-2 lg:order-1 text-center lg:text-left reveal-on-scroll is-visible">
+          <div class="space-y-3">
+            <h2 class="text-[#24875b] font-mono text-xs sm:text-sm font-bold tracking-[0.25em] uppercase">
+              FULL-STACK WEB DEVELOPER
+            </h2>
+            <p class="text-gray-300 text-sm sm:text-base leading-relaxed max-w-xs mx-auto lg:mx-0 border-l-2 border-[#24875b] pl-4 text-left">
+              I build fast, clean, and easy-to-use websites with PHP, Laravel, and MySQL. From idea to launch, made simple.
+            </p>
+          </div>
+
+          <div class="flex justify-center lg:justify-start gap-3">
+            <a href="https://github.com/mrrobin911" target="_blank" rel="noopener" aria-label="GitHub"
+               class="w-11 h-11 rounded-xl bg-white/5 backdrop-blur-md border border-white/10 flex items-center justify-center shadow-lg text-gray-300 hover:bg-[#24875b] hover:text-white hover:scale-110 hover:rotate-3 transition-all duration-300">
+              <i class="fa-brands fa-github text-lg"></i>
+            </a>
+            <a href="https://linkedin.com/in/abhayyverse" target="_blank" rel="noopener" aria-label="LinkedIn"
+               class="w-11 h-11 rounded-xl bg-white/5 backdrop-blur-md border border-white/10 flex items-center justify-center shadow-lg text-gray-300 hover:bg-[#24875b] hover:text-white hover:scale-110 hover:rotate-3 transition-all duration-300">
+              <i class="fa-brands fa-linkedin-in text-lg"></i>
+            </a>
+            <a href="https://wa.me/918423650158" target="_blank" rel="noopener" aria-label="WhatsApp"
+               class="w-11 h-11 rounded-xl bg-white/5 backdrop-blur-md border border-white/10 flex items-center justify-center shadow-lg text-gray-300 hover:bg-[#24875b] hover:text-white hover:scale-110 hover:rotate-3 transition-all duration-300">
+              <i class="fa-brands fa-whatsapp text-lg"></i>
+            </a>
+          </div>
         </div>
 
-        <!-- Academic Qualifications Timeline -->
-        <div class="max-w-4xl mx-auto timeline" id="education-list">
+        <!-- Center Column: Full-Length Portrait with Emerald Glow Orb & Shadow -->
+        <div class="relative order-1 lg:order-2 flex justify-center items-end h-[430px] sm:h-[560px] lg:h-[620px] overflow-hidden">
+          <div class="animate-orb absolute top-[15%] w-[300px] h-[300px] sm:w-[440px] sm:h-[440px] rounded-full z-0 pointer-events-none"
+               style="background: radial-gradient(circle, rgba(36,135,91,0.8) 0%, rgba(36,135,91,0.25) 45%, rgba(36,135,91,0) 72%); filter: blur(45px);"></div>
+
+          <div class="relative h-full w-full flex justify-center items-end">
+            <img src="assets/img/abhay-singh.png?v=11" alt="Abhay Singh" decoding="async"
+                 class="hero-portrait-img h-[96%] sm:h-full w-auto object-contain object-bottom z-10 drop-shadow-[0_0_50px_rgba(36,135,91,0.6)]" />
+            <div class="hero-portrait-fade absolute bottom-0 left-0 right-0 h-20 sm:h-24 z-20 pointer-events-none"></div>
+          </div>
+        </div>
+
+        <!-- Right Column: Headline, Tech Pills & Hire CTA -->
+        <div class="flex flex-col gap-8 order-3 text-center lg:text-right reveal-on-scroll is-visible">
+          <div class="space-y-4">
+            <h3 class="text-white text-3xl sm:text-5xl font-black leading-tight">
+              PHP, Laravel &amp; <br />
+              <span class="text-[#24875b]">Web Mastery.</span>
+            </h3>
+            <div class="flex flex-wrap justify-center lg:justify-end gap-2">
+              <span class="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-gray-400 text-[10px] uppercase font-bold tracking-widest hover:text-[#24875b] hover:border-[#24875b] transition-colors cursor-default">PHP 8</span>
+              <span class="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-gray-400 text-[10px] uppercase font-bold tracking-widest hover:text-[#24875b] hover:border-[#24875b] transition-colors cursor-default">Laravel</span>
+              <span class="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-gray-400 text-[10px] uppercase font-bold tracking-widest hover:text-[#24875b] hover:border-[#24875b] transition-colors cursor-default">MySQL</span>
+              <span class="px-4 py-1 bg-white/5 border border-white/10 rounded-full text-gray-400 text-[10px] uppercase font-bold tracking-widest hover:text-[#24875b] hover:border-[#24875b] transition-colors cursor-default">React.js</span>
+            </div>
+          </div>
+
+          <div class="flex justify-center lg:justify-end">
+            <a href="mailto:abhayyverse@gmail.com"
+               class="px-10 py-4 bg-[#24875b] text-white rounded-full font-black text-sm uppercase tracking-widest flex items-center gap-2 group shadow-xl hover:scale-105 hover:shadow-[0_0_40px_rgba(36,135,91,0.5)] transition-all">
+              <span>Hire Me</span>
+              <svg class="w-5 h-5 group-hover:translate-x-1.5 transition-transform" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="3" d="M14 5l7 7m0 0l-7 7m7-7H3" />
+              </svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- Bottom Animated Scroll Indicator -->
+      <div class="absolute bottom-8 flex flex-col items-center gap-2">
+        <div class="w-px bg-[#24875b] animate-scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 3. ABOUT ME SECTION                                                     -->
+    <!-- ======================================================================= -->
+    <section id="about" class="relative bg-[#050505] py-24 lg:py-28 px-6 overflow-hidden border-t border-white/5">
+      <div class="absolute top-0 right-0 w-[500px] h-[500px] bg-[#24875b]/5 blur-[120px] rounded-full pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="mb-20 reveal-on-scroll">
+          <span class="text-[#24875b] font-mono text-xs font-black tracking-[0.4em] uppercase mb-4 block text-center lg:text-left">
+            Who I Am
+          </span>
+          <h2 class="text-5xl sm:text-8xl font-black text-white uppercase tracking-tighter text-center lg:text-left leading-none">
+            ABOUT <span class="text-stroke-emerald">ME</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 items-center">
           
-          <!-- Item 1: Diploma in CS -->
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="glass p-6 md:p-8 rounded-2xl relative group hover:border-blue-500/40 transition-all">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
-                <div>
-                  <span class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-blue-600/10 text-blue-600 dark:text-blue-400 border border-blue-600/20 mb-2">
-                    Major Technical Degree
-                  </span>
-                  <h3 class="text-xl sm:text-2xl font-bold heading-text group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">
+          <!-- Portrait Card + Floating Badge -->
+          <div class="lg:col-span-5 relative group reveal-on-scroll">
+            <div class="relative rounded-[3rem] overflow-hidden border border-white/10 bg-[#050505] backdrop-blur-md">
+              <img src="assets/img/profile.jpg" alt="Abhay Singh Portrait" loading="lazy" decoding="async"
+                   class="w-full h-[420px] sm:h-[460px] object-cover object-top grayscale group-hover:grayscale-0 group-hover:scale-105 transition-all duration-1000" />
+              <div class="about-portrait-fade absolute inset-0 bg-gradient-to-t from-[#050505] via-transparent to-transparent opacity-70 pointer-events-none"></div>
+            </div>
+            <div class="animate-float-slow absolute -top-6 -right-4 sm:-right-6 bg-[#24875b] p-5 sm:p-6 rounded-2xl shadow-2xl z-20">
+              <h4 class="text-white font-black text-xl leading-none uppercase">CS</h4>
+              <p class="text-white/90 text-[8px] uppercase font-bold tracking-widest mt-1">Diploma Grad</p>
+            </div>
+          </div>
+
+          <!-- Bio & 2x2 Capability Grid -->
+          <div class="lg:col-span-7 space-y-10 reveal-on-scroll">
+            <div class="space-y-6">
+              <h3 class="text-white text-2xl sm:text-3xl font-black italic">
+                "I turn ideas into simple, fast, and working websites."
+              </h3>
+              <p class="text-gray-400 text-base sm:text-lg leading-relaxed">
+                I am <strong class="text-white">Abhay Singh</strong>, a Full Stack PHP &amp; Laravel Developer from Lucknow, India. I completed my Diploma in Computer Science &amp; Engineering and I am currently working as a Full Stack Developer Intern at <strong class="text-white">DigiCoders Technologies Pvt. Ltd.</strong> I enjoy building complete websites with safe user login, clean MySQL databases, and mobile-friendly screens.
+              </p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+              <div class="p-6 bg-white/5 border border-white/10 rounded-3xl transition-all group hover:-translate-y-1 hover:border-[#24875b]">
+                <div class="text-3xl mb-4 group-hover:scale-110 transition-transform">⚡</div>
+                <h4 class="text-white font-black text-sm uppercase mb-2 tracking-tight group-hover:text-[#24875b]">Full-Stack Websites</h4>
+                <p class="text-gray-500 text-xs leading-relaxed">
+                  I build complete websites using PHP 8, Laravel 12, and MySQL with user login and admin panels.
+                </p>
+              </div>
+
+              <div class="p-6 bg-white/5 border border-white/10 rounded-3xl transition-all group hover:-translate-y-1 hover:border-[#24875b]">
+                <div class="text-3xl mb-4 group-hover:scale-110 transition-transform">🗄️</div>
+                <h4 class="text-white font-black text-sm uppercase mb-2 tracking-tight group-hover:text-[#24875b]">Database Design</h4>
+                <p class="text-gray-500 text-xs leading-relaxed">
+                  I set up clean MySQL tables and write fast, safe queries to protect user data.
+                </p>
+              </div>
+
+              <div class="p-6 bg-white/5 border border-white/10 rounded-3xl transition-all group hover:-translate-y-1 hover:border-[#24875b]">
+                <div class="text-3xl mb-4 group-hover:scale-110 transition-transform">🎨</div>
+                <h4 class="text-white font-black text-sm uppercase mb-2 tracking-tight group-hover:text-[#24875b]">Mobile-Friendly UI</h4>
+                <p class="text-gray-500 text-xs leading-relaxed">
+                  I create clean layouts that look great on phones and laptops using JavaScript, React.js, and Tailwind CSS.
+                </p>
+              </div>
+
+              <div class="p-6 bg-[#24875b] rounded-3xl flex flex-col justify-center items-center text-center hover:scale-[1.02] transition-transform shadow-xl">
+                <h4 class="text-white font-black text-lg uppercase tracking-tighter">Available for Work</h4>
+                <p class="text-white/90 text-[10px] font-bold mt-1">Open for Internships, Freelance &amp; Full-Time Jobs</p>
+                <a href="mailto:abhayyverse@gmail.com" class="mt-4 bg-white text-[#24875b] px-5 py-2 rounded-full text-[10px] font-black uppercase tracking-wider hover:bg-gray-100 transition-colors">
+                  Contact Now
+                </a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 4. EDUCATION HISTORY TIMELINE                                           -->
+    <!-- ======================================================================= -->
+    <section id="education" class="relative bg-[#050505] py-20 lg:py-32 px-4 sm:px-6 overflow-hidden border-t border-white/5">
+      <!-- Giant EDU Watermark -->
+      <div class="absolute top-0 left-0 w-full h-full flex justify-center items-center pointer-events-none overflow-hidden opacity-[0.025] select-none">
+        <h2 class="watermark-text text-[40vw] font-black text-white leading-none">EDU</h2>
+      </div>
+
+      <div class="max-w-6xl mx-auto relative z-10">
+        <div class="text-center mb-20 lg:mb-28 reveal-on-scroll">
+          <span class="text-[#24875b] font-black tracking-[0.4em] text-[10px] sm:text-xs uppercase mb-4 block">
+            My Studies
+          </span>
+          <h2 class="text-4xl sm:text-7xl lg:text-8xl font-black text-white tracking-tighter uppercase leading-none">
+            Education <span class="text-stroke-emerald">History</span>
+          </h2>
+        </div>
+
+        <div class="relative">
+          <!-- Center Vertical Line -->
+          <div class="absolute left-1/2 -translate-x-1/2 top-0 bottom-0 w-[1px] bg-gradient-to-b from-[#24875b] via-[#24875b] to-transparent hidden lg:block"></div>
+
+          <div class="flex flex-col">
+            <!-- Item 1 -->
+            <div class="relative flex flex-col items-center lg:items-start w-full mb-12 lg:mb-16 lg:flex-row-reverse reveal-on-scroll">
+              <div class="group relative w-full lg:w-[45%] p-6 sm:p-8 bg-white/5 border border-white/10 rounded-3xl backdrop-blur-xl hover:border-[#24875b]/50 transition-all duration-500 shadow-2xl">
+                <div class="relative z-10">
+                  <div class="flex justify-between items-start mb-4 gap-2">
+                    <span class="px-3 py-1 rounded-full bg-[#24875b]/20 text-[#24875b] text-[9px] sm:text-[10px] font-black tracking-widest uppercase">
+                      Polytechnic
+                    </span>
+                    <span class="text-white font-bold text-[10px] sm:text-xs bg-white/5 px-2.5 py-1 rounded border border-white/10 italic">
+                      Completed
+                    </span>
+                  </div>
+                  <h3 class="text-xl sm:text-3xl font-black text-white mb-2 leading-tight group-hover:text-[#24875b] transition-colors uppercase">
                     Diploma in Computer Science &amp; Engineering
                   </h3>
-                </div>
-                <div class="text-left sm:text-right">
-                  <span class="text-xs font-mono font-bold text-blue-600 dark:text-blue-400 bg-black/5 dark:bg-white/5 px-3 py-1.5 rounded-lg border border-theme block sm:inline-block">
-                    2023 – 2026
-                  </span>
-                  <span class="text-[11px] font-bold text-blue-600 dark:text-blue-400 block mt-1">Completed (2026)</span>
+                  <p class="text-gray-400 text-sm font-medium flex items-center gap-2">
+                    <span class="w-4 h-[1px] bg-[#24875b] shrink-0"></span>
+                    Mahamaya Polytechnic of Information Technology, Siddharth Nagar (BTEUP)
+                  </p>
                 </div>
               </div>
-
-              <div class="space-y-1 mb-4 text-xs sm:text-sm body-text">
-                <p class="font-medium flex items-center gap-2">
-                  <i class="fa-solid fa-building-columns text-blue-600 dark:text-blue-400"></i> Mahamaya Polytechnic of Information Technology
-                </p>
-                <p class="muted-text flex items-center gap-2">
-                  <i class="fa-solid fa-map-location-dot text-blue-400"></i> Siddharth Nagar, Uttar Pradesh (Board of Technical Education Uttar Pradesh - BTEUP)
-                </p>
-              </div>
-
-              <ul class="space-y-2 text-xs sm:text-sm muted-text mb-5">
-                <li class="flex items-start gap-2.5">
-                  <i class="fa-solid fa-check text-blue-600 dark:text-blue-400 mt-1 text-xs shrink-0"></i>
-                  <span>Core subjects: Data Structures &amp; Algorithms, Object-Oriented Programming (PHP, C), Relational Databases (RDBMS), Operating Systems, Web Technologies.</span>
-                </li>
-                <li class="flex items-start gap-2.5">
-                  <i class="fa-solid fa-check text-blue-600 dark:text-blue-400 mt-1 text-xs shrink-0"></i>
-                  <span>Hands-on semester projects covering full-stack web development and database management.</span>
-                </li>
-              </ul>
-
-              <div class="flex flex-wrap gap-2 pt-3 border-t border-theme">
-                <span class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-black/5 dark:bg-white/5 border border-theme body-text">PHP</span>
-                <span class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-black/5 dark:bg-white/5 border border-theme body-text">C Programming</span>
-                <span class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-black/5 dark:bg-white/5 border border-theme body-text">MySQL</span>
-                <span class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-black/5 dark:bg-white/5 border border-theme body-text">Data Structures</span>
-                <span class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-black/5 dark:bg-white/5 border border-theme body-text">Software Engineering</span>
+              <div class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 hidden lg:flex items-center justify-center">
+                <div class="w-4 h-4 rounded-full bg-[#24875b] shadow-[0_0_15px_#24875b] z-20 border-2 border-black"></div>
               </div>
             </div>
-          </div>
 
-          <!-- Item 2: Class XII -->
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="glass p-6 md:p-8 rounded-2xl relative group hover:border-amber-400/40 transition-all">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
-                <div>
-                  <span class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 mb-2">
-                    Higher Secondary
-                  </span>
-                  <h3 class="text-xl sm:text-2xl font-bold heading-text group-hover:text-amber-600 dark:group-hover:text-amber-300 transition-colors">
-                    Senior Secondary (Class XII) — Science Stream
+            <!-- Item 2 -->
+            <div class="relative flex flex-col items-center lg:items-start w-full mb-12 lg:mb-16 lg:flex-row reveal-on-scroll">
+              <div class="group relative w-full lg:w-[45%] p-6 sm:p-8 bg-white/5 border border-white/10 rounded-3xl backdrop-blur-xl hover:border-[#24875b]/50 transition-all duration-500 shadow-2xl">
+                <div class="relative z-10">
+                  <div class="flex justify-between items-start mb-4 gap-2">
+                    <span class="px-3 py-1 rounded-full bg-[#24875b]/20 text-[#24875b] text-[9px] sm:text-[10px] font-black tracking-widest uppercase">
+                      Intermediate
+                    </span>
+                    <span class="text-white font-bold text-[10px] sm:text-xs bg-white/5 px-2.5 py-1 rounded border border-white/10 italic">
+                      Science Stream
+                    </span>
+                  </div>
+                  <h3 class="text-xl sm:text-3xl font-black text-white mb-2 leading-tight group-hover:text-[#24875b] transition-colors uppercase">
+                    Senior Secondary (Class XII)
                   </h3>
-                </div>
-                <div class="text-left sm:text-right">
-                  <span class="text-xs font-mono font-bold text-amber-600 dark:text-amber-400 bg-black/5 dark:bg-white/5 px-3 py-1.5 rounded-lg border border-theme block sm:inline-block">
-                    2021 – 2023
-                  </span>
-                  <span class="text-[11px] muted-text block mt-1">Completed (2023)</span>
+                  <p class="text-gray-400 text-sm font-medium flex items-center gap-2">
+                    <span class="w-4 h-[1px] bg-[#24875b] shrink-0"></span>
+                    L.P.N.I.C, Pandiya Khas, Basti (U.P. Board)
+                  </p>
                 </div>
               </div>
-
-              <div class="space-y-1 mb-4 text-xs sm:text-sm body-text">
-                <p class="font-medium flex items-center gap-2">
-                  <i class="fa-solid fa-school text-amber-500"></i> L.P.N.I.C, Pandiya Khas, Basti, Uttar Pradesh
-                </p>
-                <p class="muted-text flex items-center gap-2">
-                  <i class="fa-solid fa-stamp text-slate-400"></i> Board of High School and Intermediate Education Uttar Pradesh (U.P. Board)
-                </p>
-              </div>
-
-              <p class="text-xs sm:text-sm muted-text leading-relaxed mb-4">
-                Focused coursework in Physics, Chemistry, Mathematics, and Computer Science fundamentals, building solid analytical and problem-solving foundations.
-              </p>
-
-              <div class="flex flex-wrap gap-2 pt-3 border-t border-theme">
-                <span class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-black/5 dark:bg-white/5 border border-theme body-text">Mathematics</span>
-                <span class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-black/5 dark:bg-white/5 border border-theme body-text">Physics</span>
-                <span class="text-[11px] font-mono px-2.5 py-1 rounded-md bg-black/5 dark:bg-white/5 border border-theme body-text">Analytical Thinking</span>
+              <div class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 hidden lg:flex items-center justify-center">
+                <div class="w-4 h-4 rounded-full bg-[#24875b] shadow-[0_0_15px_#24875b] z-20 border-2 border-black"></div>
               </div>
             </div>
-          </div>
 
-          <!-- Item 3: Class X -->
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="glass p-6 md:p-8 rounded-2xl relative group hover:border-blue-500/40 transition-all">
-              <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-3">
-                <div>
-                  <span class="inline-block px-3 py-1 rounded-full text-[11px] font-mono font-semibold bg-blue-600/10 text-blue-600 dark:text-blue-400 border border-blue-600/20 mb-2">
-                    Secondary Education
-                  </span>
-                  <h3 class="text-xl sm:text-2xl font-bold heading-text group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">
-                    High School Examination (Class X)
+            <!-- Item 3 -->
+            <div class="relative flex flex-col items-center lg:items-start w-full mb-4 lg:flex-row-reverse reveal-on-scroll">
+              <div class="group relative w-full lg:w-[45%] p-6 sm:p-8 bg-white/5 border border-white/10 rounded-3xl backdrop-blur-xl hover:border-[#24875b]/50 transition-all duration-500 shadow-2xl">
+                <div class="relative z-10">
+                  <div class="flex justify-between items-start mb-4 gap-2">
+                    <span class="px-3 py-1 rounded-full bg-[#24875b]/20 text-[#24875b] text-[9px] sm:text-[10px] font-black tracking-widest uppercase">
+                      Secondary
+                    </span>
+                    <span class="text-white font-bold text-[10px] sm:text-xs bg-white/5 px-2.5 py-1 rounded border border-white/10 italic">
+                      High School
+                    </span>
+                  </div>
+                  <h3 class="text-xl sm:text-3xl font-black text-white mb-2 leading-tight group-hover:text-[#24875b] transition-colors uppercase">
+                    High School (Class X)
                   </h3>
-                </div>
-                <div class="text-left sm:text-right">
-                  <span class="text-xs font-mono font-bold text-blue-600 dark:text-blue-400 bg-black/5 dark:bg-white/5 px-3 py-1.5 rounded-lg border border-theme block sm:inline-block">
-                    2019 – 2021
-                  </span>
-                  <span class="text-[11px] muted-text block mt-1">Completed (2021)</span>
+                  <p class="text-gray-400 text-sm font-medium flex items-center gap-2">
+                    <span class="w-4 h-[1px] bg-[#24875b] shrink-0"></span>
+                    L.P.N.I.C, Pandiya Khas, Basti (U.P. Board)
+                  </p>
                 </div>
               </div>
-              <p class="text-xs sm:text-sm body-text mb-2">
-                <i class="fa-solid fa-school text-blue-400 mr-2"></i> L.P.N.I.C, Pandiya Khas, Basti, U.P. (U.P. Board)
-              </p>
+              <div class="absolute left-1/2 -translate-x-1/2 top-1/2 -translate-y-1/2 hidden lg:flex items-center justify-center">
+                <div class="w-4 h-4 rounded-full bg-[#24875b] shadow-[0_0_15px_#24875b] z-20 border-2 border-black"></div>
+              </div>
             </div>
           </div>
-
         </div>
-
       </div>
     </section>
 
     <!-- ======================================================================= -->
-    <!-- 4. SKILLS MATRIX SECTION -->
+    <!-- 5. PROFESSIONAL EXPERIENCE (STICKY STACKED CARDS)                       -->
     <!-- ======================================================================= -->
-    <section id="skills" class="py-24 sm:py-32 border-t border-theme">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        
-        <div class="text-center max-w-2xl mx-auto mb-16">
-          <span class="text-xs font-mono text-blue-600 dark:text-blue-400 uppercase tracking-widest font-bold">Skills &amp; Technologies</span>
-          <h2 class="text-3xl sm:text-5xl font-extrabold heading-text mt-2">
-            Skills &amp; <span class="text-accent">Technologies.</span>
-          </h2>
-          <p class="muted-text text-sm sm:text-base mt-4">
-            The core programming languages, frameworks, and tools I use to build fast, modern, and reliable web applications.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          
-          <!-- Backend & Core -->
-          <div class="glass p-6 rounded-2xl border border-blue-600/20">
-            <div class="h-12 w-12 rounded-xl bg-blue-600/10 text-blue-600 dark:text-blue-400 grid place-items-center text-xl mb-4">
-              <i class="fa-solid fa-server"></i>
-            </div>
-            <h3 class="text-lg font-bold heading-text mb-4">Backend &amp; Core</h3>
-            <ul class="space-y-3 text-xs sm:text-sm body-text">
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>PHP 8+</span>
-                <span class="text-blue-600 dark:text-blue-400 font-mono text-xs font-bold">90%</span>
-              </li>
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>Laravel 12</span>
-                <span class="text-blue-600 dark:text-blue-400 font-mono text-xs font-bold">85%</span>
-              </li>
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>RESTful APIs</span>
-                <span class="text-blue-600 dark:text-blue-400 font-mono text-xs font-bold">85%</span>
-              </li>
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>MVC Architecture</span>
-                <span class="text-blue-600 dark:text-blue-400 font-mono text-xs font-bold">90%</span>
-              </li>
-              <li class="flex items-center justify-between">
-                <span>C Programming</span>
-                <span class="text-blue-600 dark:text-blue-400 font-mono text-xs font-bold">75%</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Frontend & UI -->
-          <div class="glass p-6 rounded-2xl border border-amber-500/20">
-            <div class="h-12 w-12 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 grid place-items-center text-xl mb-4">
-              <i class="fa-solid fa-code"></i>
-            </div>
-            <h3 class="text-lg font-bold heading-text mb-4">Frontend &amp; UI</h3>
-            <ul class="space-y-3 text-xs sm:text-sm body-text">
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>HTML5 &amp; Semantics</span>
-                <span class="text-amber-600 dark:text-amber-400 font-mono text-xs font-bold">95%</span>
-              </li>
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>CSS3 &amp; Glassmorphism</span>
-                <span class="text-amber-600 dark:text-amber-400 font-mono text-xs font-bold">92%</span>
-              </li>
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>JavaScript (ES6+)</span>
-                <span class="text-amber-600 dark:text-amber-400 font-mono text-xs font-bold">85%</span>
-              </li>
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>Tailwind CSS</span>
-                <span class="text-amber-600 dark:text-amber-400 font-mono text-xs font-bold">90%</span>
-              </li>
-              <li class="flex items-center justify-between">
-                <span>React.js</span>
-                <span class="text-amber-600 dark:text-amber-400 font-mono text-xs font-bold">80%</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Databases & Modeling -->
-          <div class="glass p-6 rounded-2xl border border-amber-500/20">
-            <div class="h-12 w-12 rounded-xl bg-amber-500/10 text-amber-600 dark:text-amber-400 grid place-items-center text-xl mb-4">
-              <i class="fa-solid fa-database"></i>
-            </div>
-            <h3 class="text-lg font-bold heading-text mb-4">Databases</h3>
-            <ul class="space-y-3 text-xs sm:text-sm body-text">
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>MySQL</span>
-                <span class="text-amber-600 dark:text-amber-400 font-mono text-xs font-bold">90%</span>
-              </li>
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>Relational Schema (RDBMS)</span>
-                <span class="text-amber-600 dark:text-amber-400 font-mono text-xs font-bold">88%</span>
-              </li>
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>Query Optimization</span>
-                <span class="text-amber-600 dark:text-amber-400 font-mono text-xs font-bold">85%</span>
-              </li>
-              <li class="flex items-center justify-between">
-                <span>Prepared Statements (PDO)</span>
-                <span class="text-amber-600 dark:text-amber-400 font-mono text-xs font-bold">90%</span>
-              </li>
-            </ul>
-          </div>
-
-          <!-- Tools & Workflow -->
-          <div class="glass p-6 rounded-2xl border border-blue-600/20">
-            <div class="h-12 w-12 rounded-xl bg-blue-600/10 text-blue-600 dark:text-blue-400 grid place-items-center text-xl mb-4">
-              <i class="fa-solid fa-toolbox"></i>
-            </div>
-            <h3 class="text-lg font-bold heading-text mb-4">Tools &amp; Workflow</h3>
-            <ul class="space-y-3 text-xs sm:text-sm body-text">
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>Git &amp; GitHub</span>
-                <span class="text-blue-600 dark:text-blue-400 font-mono text-xs font-bold">88%</span>
-              </li>
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>VS Code</span>
-                <span class="text-blue-600 dark:text-blue-400 font-mono text-xs font-bold">92%</span>
-              </li>
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>Postman API Testing</span>
-                <span class="text-blue-600 dark:text-blue-400 font-mono text-xs font-bold">85%</span>
-              </li>
-              <li class="flex items-center justify-between pb-2 border-b border-theme">
-                <span>XAMPP / Apache</span>
-                <span class="text-blue-600 dark:text-blue-400 font-mono text-xs font-bold">90%</span>
-              </li>
-              <li class="flex items-center justify-between">
-                <span>Vite &amp; Composer</span>
-                <span class="text-blue-600 dark:text-blue-400 font-mono text-xs font-bold">82%</span>
-              </li>
-            </ul>
-          </div>
-
-        </div>
-
+    <section id="experience" class="relative bg-[#030303] py-24 px-6 overflow-hidden border-t border-white/5">
+      <div class="absolute top-20 left-1/2 -translate-x-1/2 opacity-[0.025] select-none pointer-events-none whitespace-nowrap">
+        <h2 class="watermark-text text-[30vw] font-black text-white tracking-tighter">WORK</h2>
       </div>
-    </section>
 
-    <!-- ======================================================================= -->
-    <!-- 5. WORK EXPERIENCE (INCLUDES PHP INDUSTRIAL INTERNSHIP TRAINING) -->
-    <!-- ======================================================================= -->
-    <section id="experience" class="py-24 sm:py-32 border-t border-theme section-alt">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        
-        <div class="text-center max-w-2xl mx-auto mb-16">
-          <span class="text-xs font-mono text-blue-600 dark:text-blue-400 uppercase tracking-widest font-bold">Work Experience</span>
-          <h2 class="text-3xl sm:text-5xl font-extrabold heading-text mt-2">
-            Work Experience &amp; <span class="text-accent">Training.</span>
-          </h2>
-        </div>
-
-        <div class="max-w-4xl mx-auto space-y-8">
-          
-          <!-- Experience 1: DigiCoders Active Internship -->
-          <div class="glass p-8 rounded-3xl border border-blue-600/30 relative overflow-hidden">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-              <div>
-                <span class="px-3 py-1 rounded-full text-xs font-mono bg-blue-600/10 text-blue-600 dark:text-blue-400 border border-blue-600/20 font-bold">
-                  Active Internship
-                </span>
-                <h3 class="text-2xl font-bold heading-text mt-2">Full Stack Developer Intern</h3>
-                <p class="text-sm font-semibold text-blue-600 dark:text-blue-400 mt-1">@ DigiCoders Technologies Pvt. Ltd., Lucknow</p>
-              </div>
-              <span class="text-xs font-mono font-bold body-text bg-black/5 dark:bg-white/5 px-4 py-2 rounded-xl border border-theme self-start sm:self-auto">
-                July 2026 – Present (6 Months)
-              </span>
-            </div>
-
-            <p class="text-sm body-text leading-relaxed mb-5">
-              Developing dynamic web applications using PHP, Laravel, MySQL, JavaScript, and Tailwind CSS. Implementing authenticated customer portals, interactive order management flows, and RESTful APIs under senior engineering mentorship.
-            </p>
-
-            <ul class="space-y-2 text-xs sm:text-sm muted-text mb-6">
-              <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-check text-blue-600 dark:text-blue-400 mt-1 text-xs shrink-0"></i>
-                <span>Engineered robust server-side business logic, session security, and MySQL database schemas.</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-check text-blue-600 dark:text-blue-400 mt-1 text-xs shrink-0"></i>
-                <span>Built responsive, clean frontend interfaces using modern HTML5, CSS3, and JavaScript.</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-check text-blue-600 dark:text-blue-400 mt-1 text-xs shrink-0"></i>
-                <span>Optimized database queries and integrated secure forms with automated email notifications.</span>
-              </li>
-            </ul>
-
-            <div class="flex flex-wrap gap-2 pt-4 border-t border-theme">
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">PHP 8</span>
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">Laravel 12</span>
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">MySQL</span>
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">JavaScript</span>
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">Tailwind CSS</span>
-            </div>
-          </div>
-
-          <!-- Experience 2: PHP Industrial Summer Training & Internship (MOVED HERE AS REQUESTED) -->
-          <div class="glass p-8 rounded-3xl border border-amber-500/30 relative overflow-hidden">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-              <div>
-                <span class="px-3 py-1 rounded-full text-xs font-mono bg-amber-500/10 text-amber-600 dark:text-amber-400 border border-amber-500/20 font-bold">
-                  Summer Training &amp; Internship
-                </span>
-                <h3 class="text-2xl font-bold heading-text mt-2">PHP Web Development Industrial Training Intern</h3>
-                <p class="text-sm font-semibold text-amber-600 dark:text-amber-400 mt-1">@ DigiCoders Technologies Pvt. Ltd., Lucknow</p>
-              </div>
-              <span class="text-xs font-mono font-bold body-text bg-black/5 dark:bg-white/5 px-4 py-2 rounded-xl border border-theme self-start sm:self-auto">
-                July 2025 (45 Days Intensive)
-              </span>
-            </div>
-
-            <p class="text-sm body-text leading-relaxed mb-5">
-              Completed an intensive 45-day summer industrial training program dedicated to core PHP web engineering, relational MySQL modeling, session security, and dynamic web application delivery.
-            </p>
-
-            <ul class="space-y-2 text-xs sm:text-sm muted-text mb-6">
-              <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-check text-amber-500 mt-1 text-xs shrink-0"></i>
-                <span>Mastered server-side programming with PHP 8 and secure database interactions using MySQL PDO.</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-check text-amber-500 mt-1 text-xs shrink-0"></i>
-                <span>Engineered CRUD applications with user authentication, input sanitization, and session tracking.</span>
-              </li>
-              <li class="flex items-start gap-2.5">
-                <i class="fa-solid fa-check text-amber-500 mt-1 text-xs shrink-0"></i>
-                <span>Designed relational database schemas, foreign keys, and optimized indexing for fast queries.</span>
-              </li>
-            </ul>
-
-            <div class="flex flex-wrap gap-2 pt-4 border-t border-theme">
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">PHP 8</span>
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">MySQL</span>
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">Apache/XAMPP</span>
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">Authentication</span>
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">CRUD Engine</span>
-            </div>
-          </div>
-
-          <!-- Experience 3: Freelance Engagements -->
-          <div class="glass p-8 rounded-3xl border border-theme">
-            <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4">
-              <div>
-                <span class="px-3 py-1 rounded-full text-xs font-mono bg-black/5 dark:bg-white/5 muted-text border border-theme font-bold">
-                  Client Engagements
-                </span>
-                <h3 class="text-2xl font-bold heading-text mt-2">Freelance Web Developer</h3>
-                <p class="text-sm font-semibold muted-text mt-1">Independent Projects • Remote / Lucknow</p>
-              </div>
-              <span class="text-xs font-mono font-bold body-text bg-black/5 dark:bg-white/5 px-4 py-2 rounded-xl border border-theme self-start sm:self-auto">
-                2024 – Present
-              </span>
-            </div>
-
-            <p class="text-sm body-text leading-relaxed mb-5">
-              Delivered custom web applications, responsive portfolios, and database management CRUD tools for businesses and academic projects.
-            </p>
-
-            <div class="flex flex-wrap gap-2 pt-4 border-t border-theme">
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">PHP</span>
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">MySQL</span>
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">Bootstrap 5</span>
-              <span class="text-xs font-mono px-3 py-1 rounded-lg bg-black/5 dark:bg-white/5 border border-theme body-text">JavaScript</span>
-            </div>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 6. FEATURED PROJECTS CATALOG WITH FILTERING -->
-    <!-- ======================================================================= -->
-    <section id="projects" class="py-24 sm:py-32 border-t border-theme">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        
-        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-12">
-          <div>
-            <span class="text-xs font-mono text-blue-600 dark:text-blue-400 uppercase tracking-widest font-bold">Portfolio &amp; Projects</span>
-            <h2 class="text-3xl sm:text-5xl font-extrabold heading-text mt-2">
-              Featured <span class="text-accent">Web Projects.</span>
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="flex flex-col lg:flex-row justify-between items-start lg:items-end mb-20 gap-6 reveal-on-scroll">
+          <div class="max-w-2xl">
+            <span class="text-[#24875b] font-mono text-sm font-bold tracking-[0.4em] uppercase mb-4 block">
+              Where I Worked
+            </span>
+            <h2 class="text-5xl sm:text-8xl font-black text-white leading-[0.9] tracking-tighter">
+              WORK <br />
+              <span class="text-stroke-white">EXPERIENCE</span>
             </h2>
-            <p class="text-sm muted-text mt-2 max-w-xl">
-              Production-ready web applications built with robust backend architectures, clean relational databases, and dynamic interactive user experiences.
-            </p>
           </div>
-
-          <!-- Category Filters -->
-          <div class="flex flex-wrap gap-2">
-            <button class="project-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-blue-600 text-white font-bold transition-all cursor-pointer" data-filter="All">All Projects (2)</button>
-            <button class="project-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/5 text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-white transition-all cursor-pointer" data-filter="PHP">Full-Stack &amp; PHP</button>
-            <button class="project-filter-btn px-4 py-2 rounded-full text-xs font-semibold bg-black/5 dark:bg-white/5 text-slate-600 dark:text-slate-300 hover:text-blue-600 dark:hover:text-white transition-all cursor-pointer" data-filter="Frontend">Frontend &amp; JS</button>
+          <div class="text-gray-500 text-right font-mono text-xs hidden lg:block">
+            SCROLL TO READ <br /> ROLES &amp; WORK
           </div>
         </div>
 
-        <!-- Dynamic Projects Grid (Pre-rendered for Instant Loading) -->
-        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-2 gap-8">
+        <div class="space-y-16 sm:space-y-24">
           
-          <!-- Project 1: Food Delivery -->
-          <div class="glass glass-hover rounded-2xl overflow-hidden flex flex-col group transition-all duration-300 hover:-translate-y-2 border border-theme hover:border-blue-500/40">
-            <div class="relative aspect-video overflow-hidden bg-black">
-              <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=900&auto=format&fit=crop&q=80" alt="Food Delivery Web Application" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent"></div>
-              <span class="absolute top-3 left-3 text-[11px] font-mono font-bold px-3 py-1 rounded-full bg-black/85 text-blue-400 border border-blue-600/30 backdrop-blur-sm">Full-Stack Web App</span>
-              <span class="absolute bottom-3 left-3 text-[11px] font-mono font-medium text-white/90 bg-black/60 px-2.5 py-0.5 rounded-md backdrop-blur-sm flex items-center gap-1.5">
-                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Verified Build
+          <!-- Experience 01 -->
+          <div class="lg:sticky lg:top-28 group reveal-on-scroll">
+            <div class="bg-[#0a0a0a] border border-white/10 rounded-[2.5rem] sm:rounded-[3rem] p-8 lg:p-12 shadow-2xl relative overflow-hidden transition-all duration-500 hover:border-[#24875b]/50">
+              <span class="exp-number absolute -right-4 -bottom-10 text-[12rem] sm:text-[15rem] font-black text-white/5 select-none leading-none group-hover:text-[#24875b]/10 transition-colors">
+                01
               </span>
-            </div>
-            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
-              <div>
-                <span class="text-xs font-mono text-blue-600 dark:text-blue-400 font-bold mb-1 block">PHP &amp; Laravel</span>
-                <h3 class="text-xl font-bold heading-text group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">Food Delivery Web Application</h3>
-                <p class="text-xs body-text font-medium mt-1">Full-Stack Ordering Platform with Dynamic Menu, Cart &amp; Admin Dashboard</p>
-                <p class="text-xs sm:text-sm muted-text leading-relaxed mt-3">A comprehensive food ordering web application engineered with PHP, MySQL, and modern JavaScript. Features secure session authentication, dynamic cuisine filtering, real-time cart recalculation, checkout flow, and an administrative CMS for menu management and live order tracking.</p>
-              </div>
-              <div class="mt-6 pt-4 border-t border-theme">
-                <div class="flex flex-wrap gap-1.5 mb-5">
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">PHP 8</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">MySQL</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">JavaScript (ES6+)</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">Tailwind CSS</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">PDO &amp; Session Auth</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">Apache / XAMPP</span>
-                </div>
-                <div class="flex items-center justify-between gap-3">
-                  <button type="button" class="view-project-btn text-xs font-bold px-3.5 py-1.5 rounded-lg bg-blue-600/10 hover:bg-blue-600 text-blue-600 dark:text-blue-400 hover:text-white transition-all flex items-center gap-1.5 cursor-pointer" data-id="1">
-                    <i class="fa-solid fa-circle-info"></i> <span>Details</span>
-                  </button>
-                  <div class="flex items-center gap-2">
-                    <a href="https://github.com/abhayyverse/food-delivery-app" target="_blank" rel="noopener" class="h-8 px-2.5 rounded-lg bg-black/5 dark:bg-white/5 hover:bg-blue-600/20 text-slate-700 dark:text-slate-300 hover:text-blue-400 flex items-center gap-1.5 text-xs font-mono transition-colors" title="GitHub Repository"><i class="fa-brands fa-github text-sm"></i> <span>Code</span></a>
-                    <a href="https://github.com/abhayyverse/food-delivery-app" target="_blank" rel="noopener" class="h-8 px-2.5 rounded-lg bg-blue-600 text-white hover:bg-blue-700 flex items-center gap-1.5 text-xs font-mono font-semibold transition-colors shadow-sm shadow-blue-600/25" title="Live Demo / Preview"><span>Live</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></a>
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 relative z-10">
+                <div class="lg:col-span-5 space-y-6">
+                  <div>
+                    <h3 class="text-[#24875b] font-mono text-sm font-black mb-2 tracking-widest">
+                      Active Internship
+                    </h3>
+                    <h4 class="text-3xl sm:text-5xl font-black text-white leading-tight uppercase">
+                      Full Stack Developer Intern
+                    </h4>
                   </div>
+                  <div class="space-y-1">
+                    <p class="text-xl font-bold text-gray-400">DigiCoders Technologies Pvt. Ltd.</p>
+                    <p class="text-gray-600 font-mono text-xs uppercase">Lucknow, Uttar Pradesh (Onsite)</p>
+                  </div>
+                  <div class="flex flex-wrap gap-2 pt-2">
+                    <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] text-gray-400 font-bold uppercase">PHP 8</span>
+                    <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] text-gray-400 font-bold uppercase">Laravel 12</span>
+                    <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] text-gray-400 font-bold uppercase">MySQL</span>
+                    <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] text-gray-400 font-bold uppercase">JavaScript</span>
+                  </div>
+                </div>
+                <div class="lg:col-span-7 flex flex-col justify-center">
+                  <ul class="space-y-5">
+                    <li class="flex gap-4 text-gray-300 text-sm sm:text-lg leading-relaxed group/item">
+                      <span class="text-[#24875b] font-black mt-0.5 group-hover/item:scale-125 transition-transform">/</span>
+                      <span>Built backend features, safe user login systems, and MySQL database tables.</span>
+                    </li>
+                    <li class="flex gap-4 text-gray-300 text-sm sm:text-lg leading-relaxed group/item">
+                      <span class="text-[#24875b] font-black mt-0.5 group-hover/item:scale-125 transition-transform">/</span>
+                      <span>Worked on live client websites with mobile-friendly pages using JavaScript and Tailwind CSS.</span>
+                    </li>
+                    <li class="flex gap-4 text-gray-300 text-sm sm:text-lg leading-relaxed group/item">
+                      <span class="text-[#24875b] font-black mt-0.5 group-hover/item:scale-125 transition-transform">/</span>
+                      <span>Created clean APIs and improved SQL queries so pages load faster.</span>
+                    </li>
+                    <li class="flex gap-4 text-gray-300 text-sm sm:text-lg leading-relaxed group/item">
+                      <span class="text-[#24875b] font-black mt-0.5 group-hover/item:scale-125 transition-transform">/</span>
+                      <span>Used Git and GitHub for daily code updates and team reviews.</span>
+                    </li>
+                  </ul>
                 </div>
               </div>
             </div>
           </div>
 
-          <!-- Project 2: DesiKart -->
-          <div class="glass glass-hover rounded-2xl overflow-hidden flex flex-col group transition-all duration-300 hover:-translate-y-2 border border-theme hover:border-blue-500/40">
-            <div class="relative aspect-video overflow-hidden bg-black">
-              <img src="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=900&auto=format&fit=crop&q=80" alt="DesiKart" class="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500" loading="lazy">
-              <div class="absolute inset-0 bg-gradient-to-t from-black/75 via-black/15 to-transparent"></div>
-              <span class="absolute top-3 left-3 text-[11px] font-mono font-bold px-3 py-1 rounded-full bg-black/85 text-blue-400 border border-blue-600/30 backdrop-blur-sm">E-Commerce</span>
-              <span class="absolute bottom-3 left-3 text-[11px] font-mono font-medium text-white/90 bg-black/60 px-2.5 py-0.5 rounded-md backdrop-blur-sm flex items-center gap-1.5">
-                <span class="h-1.5 w-1.5 rounded-full bg-emerald-400 animate-pulse"></span> Verified Build
+          <!-- Experience 02 -->
+          <div class="lg:sticky lg:top-28 group reveal-on-scroll">
+            <div class="bg-[#0a0a0a] border border-white/10 rounded-[2.5rem] sm:rounded-[3rem] p-8 lg:p-12 shadow-2xl relative overflow-hidden transition-all duration-500 hover:border-[#24875b]/50">
+              <span class="exp-number absolute -right-4 -bottom-10 text-[12rem] sm:text-[15rem] font-black text-white/5 select-none leading-none group-hover:text-[#24875b]/10 transition-colors">
+                02
               </span>
-            </div>
-            <div class="p-6 sm:p-7 flex-1 flex flex-col justify-between">
-              <div>
-                <span class="text-xs font-mono text-blue-600 dark:text-blue-400 font-bold mb-1 block">Frontend &amp; JavaScript</span>
-                <h3 class="text-xl font-bold heading-text group-hover:text-blue-600 dark:group-hover:text-blue-300 transition-colors">DesiKart — Modern E-Commerce Platform</h3>
-                <p class="text-xs body-text font-medium mt-1">Responsive Shopping Experience with Dynamic Cart &amp; Product Catalog</p>
-                <p class="text-xs sm:text-sm muted-text leading-relaxed mt-3">A fast, modern e-commerce web application featuring categorized product discovery, interactive quick-view modal previews, persistent cart drawer with LocalStorage, dynamic total checkout calculation, and a mobile-first responsive layout.</p>
-              </div>
-              <div class="mt-6 pt-4 border-t border-theme">
-                <div class="flex flex-wrap gap-1.5 mb-5">
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">JavaScript ES6+</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">HTML5</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">CSS3 / Flexbox</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">Bootstrap 5</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">LocalStorage API</span>
-                  <span class="text-[10px] font-mono px-2.5 py-0.5 rounded-md bg-black/5 dark:bg-white/5 body-text border border-theme font-medium">Responsive UI</span>
-                </div>
-                <div class="flex items-center justify-between gap-3">
-                  <button type="button" class="view-project-btn text-xs font-bold px-3.5 py-1.5 rounded-lg bg-blue-600/10 hover:bg-blue-600 text-blue-600 dark:text-blue-400 hover:text-white transition-all flex items-center gap-1.5 cursor-pointer" data-id="2">
-                    <i class="fa-solid fa-circle-info"></i> <span>Details</span>
-                  </button>
-                  <div class="flex items-center gap-2">
-                    <a href="https://github.com/abhayyverse/desikart-ecommerce" target="_blank" rel="noopener" class="h-8 px-2.5 rounded-lg bg-black/5 dark:bg-white/5 hover:bg-blue-600/20 text-slate-700 dark:text-slate-300 hover:text-blue-400 flex items-center gap-1.5 text-xs font-mono transition-colors" title="GitHub Repository"><i class="fa-brands fa-github text-sm"></i> <span>Code</span></a>
-                    <a href="https://github.com/abhayyverse/desikart-ecommerce" target="_blank" rel="noopener" class="h-8 px-2.5 rounded-lg bg-blue-600 text-white hover:bg-blue-700 flex items-center gap-1.5 text-xs font-mono font-semibold transition-colors shadow-sm shadow-blue-600/25" title="Live Demo / Preview"><span>Live</span> <i class="fa-solid fa-arrow-up-right-from-square text-[10px]"></i></a>
+              <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 relative z-10">
+                <div class="lg:col-span-5 space-y-6">
+                  <div>
+                    <h3 class="text-[#24875b] font-mono text-sm font-black mb-2 tracking-widest">
+                      Independent Projects
+                    </h3>
+                    <h4 class="text-3xl sm:text-5xl font-black text-white leading-tight uppercase">
+                      Freelance Web Developer
+                    </h4>
                   </div>
+                  <div class="space-y-1">
+                    <p class="text-xl font-bold text-gray-400">Independent Projects</p>
+                    <p class="text-gray-600 font-mono text-xs uppercase">Remote / Lucknow</p>
+                  </div>
+                  <div class="flex flex-wrap gap-2 pt-2">
+                    <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] text-gray-400 font-bold uppercase">Full-Stack</span>
+                    <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] text-gray-400 font-bold uppercase">E-Commerce</span>
+                    <span class="px-3 py-1 bg-white/5 border border-white/10 rounded-full text-[10px] text-gray-400 font-bold uppercase">UI Design</span>
+                  </div>
+                </div>
+                <div class="lg:col-span-7 flex flex-col justify-center">
+                  <ul class="space-y-5">
+                    <li class="flex gap-4 text-gray-300 text-sm sm:text-lg leading-relaxed group/item">
+                      <span class="text-[#24875b] font-black mt-0.5 group-hover/item:scale-125 transition-transform">/</span>
+                      <span>Built custom websites, online stores, and interactive shopping carts for clients.</span>
+                    </li>
+                    <li class="flex gap-4 text-gray-300 text-sm sm:text-lg leading-relaxed group/item">
+                      <span class="text-[#24875b] font-black mt-0.5 group-hover/item:scale-125 transition-transform">/</span>
+                      <span>Designed mobile-friendly layouts using HTML5, CSS3, Bootstrap 5, and JavaScript.</span>
+                    </li>
+                    <li class="flex gap-4 text-gray-300 text-sm sm:text-lg leading-relaxed group/item">
+                      <span class="text-[#24875b] font-black mt-0.5 group-hover/item:scale-125 transition-transform">/</span>
+                      <span>Added admin panels and quick WhatsApp order buttons for local businesses.</span>
+                    </li>
+                  </ul>
                 </div>
               </div>
             </div>
@@ -945,716 +547,762 @@
 
         </div>
 
-        <!-- ======================================================================= -->
-        <!-- NEW PROJECTS COMING SOON (AUTHENTIC PUBLIC BANNER + DISCREET OWNER ACCESS) -->
-        <!-- ======================================================================= -->
-        <div class="mt-16 sm:mt-20 p-8 sm:p-14 rounded-3xl glass border border-dashed border-blue-600/30 text-center relative overflow-hidden group shadow-lg">
-          <div id="rocket-admin-trigger" class="inline-flex items-center justify-center w-16 h-16 rounded-2xl bg-blue-600/10 text-blue-600 dark:text-blue-400 mb-4 text-2xl group-hover:scale-110 transition-transform cursor-pointer select-none" title="In Active Development">
-            <i class="fa-solid fa-rocket animate-pulse"></i>
+        <div class="mt-24 h-px bg-gradient-to-r from-transparent via-[#24875b]/30 to-transparent"></div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 6. SUMMER TRAINING & TECHNICAL SKILLS                                   -->
+    <!-- ======================================================================= -->
+    <section id="skills" class="relative bg-[#050505] py-24 px-6 overflow-hidden">
+      <div class="absolute top-1/2 left-0 w-[300px] h-[300px] bg-[#24875b]/10 blur-[100px] rounded-full pointer-events-none"></div>
+
+      <div class="max-w-6xl mx-auto relative z-10">
+        <div class="mb-16 text-center lg:text-left reveal-on-scroll">
+          <span class="text-[#24875b] font-mono text-xs font-black tracking-[0.4em] uppercase mb-4 block">
+            Skills &amp; Training
+          </span>
+          <h2 class="text-4xl sm:text-6xl font-black text-white uppercase tracking-tighter">
+            Training &amp; <span class="text-stroke-emerald">Tools</span>
+          </h2>
+        </div>
+
+        <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          
+          <!-- Card 1: Summer Training -->
+          <div class="group relative p-8 bg-white/5 border border-white/10 rounded-[2.5rem] backdrop-blur-xl hover:border-[#24875b]/40 hover:-translate-y-2 transition-all duration-500 overflow-hidden reveal-on-scroll">
+            <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#24875b] to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div class="flex justify-between items-start mb-6">
+              <div class="text-4xl">💻</div>
+              <span class="text-[10px] font-bold text-[#24875b] bg-[#24875b]/10 px-3 py-1 rounded-full border border-[#24875b]/20">
+                45 Days Summer Training
+              </span>
+            </div>
+            <h3 class="text-white text-2xl font-black mb-4 group-hover:text-[#24875b] transition-colors uppercase italic">
+              DigiCoders Technologies Pvt. Ltd., Lucknow
+            </h3>
+            <p class="text-gray-400 text-xs mb-5 leading-relaxed">
+              45-day PHP Web Development training focused on building dynamic websites, MySQL databases, and safe login systems.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#PHP8</span>
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#MySQL</span>
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#HTML5</span>
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#CSS3</span>
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#JavaScript</span>
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#XAMPP</span>
+            </div>
+            <div class="absolute -bottom-6 -right-6 w-24 h-24 bg-[#24875b]/5 rounded-full group-hover:scale-150 transition-transform duration-700"></div>
           </div>
-          <div class="block">
-            <span class="inline-flex items-center gap-2 px-3.5 py-1.5 rounded-full bg-blue-600/10 text-blue-600 dark:text-blue-400 font-mono text-xs font-bold uppercase tracking-wider mb-2 border border-blue-600/20">
-              <span class="h-2 w-2 rounded-full bg-blue-600 animate-ping"></span>
-              Active Development
+
+          <!-- Card 2: Full Stack Tools -->
+          <div class="group relative p-8 bg-white/5 border border-white/10 rounded-[2.5rem] backdrop-blur-xl hover:border-[#24875b]/40 hover:-translate-y-2 transition-all duration-500 overflow-hidden reveal-on-scroll">
+            <div class="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-transparent via-[#24875b] to-transparent opacity-0 group-hover:opacity-100 transition-opacity"></div>
+            <div class="flex justify-between items-start mb-6">
+              <div class="text-4xl">⚡</div>
+              <span class="text-[10px] font-bold text-[#24875b] bg-[#24875b]/10 px-3 py-1 rounded-full border border-[#24875b]/20">
+                Daily Tech Stack
+              </span>
+            </div>
+            <h3 class="text-white text-2xl font-black mb-4 group-hover:text-[#24875b] transition-colors uppercase italic">
+              Core Web &amp; UI Technologies
+            </h3>
+            <p class="text-gray-400 text-xs mb-5 leading-relaxed">
+              Main tools and frameworks I use every day to build fast websites, clean APIs, and responsive user screens.
+            </p>
+            <div class="flex flex-wrap gap-2">
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#Laravel12</span>
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#ReactJS</span>
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#TailwindCSS</span>
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#Bootstrap5</span>
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#PDO_RDBMS</span>
+              <span class="text-[10px] font-mono font-bold text-gray-400 bg-black/40 px-3 py-1 rounded-lg border border-white/5 group-hover:border-[#24875b]/30 group-hover:text-[#24875b] transition-all">#Git_GitHub</span>
+            </div>
+            <div class="absolute -bottom-6 -right-6 w-24 h-24 bg-[#24875b]/5 rounded-full group-hover:scale-150 transition-transform duration-700"></div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ======================================================================= -->
+    <!-- 7. SELECTED PROJECTS (ONLY FOOD DELIVERY & DESIKART)                    -->
+    <!-- ======================================================================= -->
+    <section id="projects" class="relative bg-[#050505] py-24 px-6 overflow-hidden border-t border-white/5">
+      <!-- Giant PROJECTS Watermark -->
+      <div class="absolute top-0 right-0 w-full h-full flex justify-center items-center opacity-[0.025] pointer-events-none select-none">
+        <h2 class="watermark-text text-[18vw] font-black text-white">PROJECTS</h2>
+      </div>
+
+      <div class="max-w-7xl mx-auto relative z-10">
+        
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 reveal-on-scroll">
+          <div class="text-center lg:text-left">
+            <span class="text-[#24875b] font-mono text-xs font-black tracking-[0.4em] uppercase mb-4 block">
+              My Work
+            </span>
+            <h2 class="text-5xl sm:text-8xl font-black text-white uppercase tracking-tighter leading-none">
+              SELECTED <br />
+              <span class="text-stroke-emerald">PROJECTS</span>
+            </h2>
+          </div>
+
+          <!-- Filter Buttons + Owner Controls -->
+          <div class="flex flex-wrap items-center justify-center md:justify-end gap-2">
+            <button type="button" id="filter-all-btn" class="project-filter-btn px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all border bg-[#24875b] border-[#24875b] text-white cursor-pointer" data-filter="All">All (2)</button>
+            <button type="button" class="project-filter-btn px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all border bg-white/5 border-white/10 text-gray-400 hover:text-[#24875b] cursor-pointer" data-filter="PHP">Full-Stack &amp; PHP</button>
+            <button type="button" class="project-filter-btn px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest transition-all border bg-white/5 border-white/10 text-gray-400 hover:text-[#24875b] cursor-pointer" data-filter="Frontend">Frontend &amp; JS</button>
+
+            <!-- Owner Add Project, Visitor Log & Logout (Hidden until logged in) -->
+            <button type="button" id="add-project-open-btn" class="hidden px-4 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest bg-[#24875b] text-white hover:opacity-90 transition-all cursor-pointer flex items-center gap-1.5 shadow-lg">
+              <i class="fa-solid fa-plus"></i> Add Project
+            </button>
+            <button type="button" id="visitor-log-open-btn" class="hidden px-4 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest bg-white/10 border border-white/15 text-white hover:border-[#24875b] transition-all cursor-pointer flex items-center gap-1.5">
+              <i class="fa-solid fa-chart-line text-[#24875b]"></i> Visitors (<span id="visitor-count-badge">0</span>)
+            </button>
+            <button type="button" id="owner-logout-btn" title="Logout Owner" class="hidden h-9 w-9 rounded-full bg-red-500/15 border border-red-500/30 text-red-400 hover:bg-red-500 hover:text-white transition-all cursor-pointer flex items-center justify-center text-xs">
+              <i class="fa-solid fa-right-from-bracket"></i>
+            </button>
+
+            <!-- Clear Owner Login Button (Visible when logged out) -->
+            <button type="button" id="owner-login-open-btn" title="Owner Login (Add / Edit Projects)" aria-label="Owner Login"
+                    class="px-4 py-2.5 rounded-full bg-white/5 border border-white/15 text-gray-300 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest">
+              <i class="fa-solid fa-lock text-[#24875b]"></i> Owner Login
+            </button>
+          </div>
+        </div>
+
+        <!-- Prominent Owner Mode Bar (Shown automatically after Login) -->
+        <div id="owner-mode-banner" style="display: none;" class="mb-8 p-4 sm:p-5 rounded-2xl bg-[#24875b]/15 border border-[#24875b]/40 flex flex-wrap items-center justify-between gap-4">
+          <div class="flex items-center gap-3">
+            <span class="h-3 w-3 rounded-full bg-[#24875b] animate-pulse"></span>
+            <span class="text-xs sm:text-sm font-bold text-white">
+              Owner Mode Active — You can Add, Edit, or Delete any Project &amp; Certificate below.
             </span>
           </div>
-          <h3 class="text-2xl sm:text-4xl font-extrabold heading-text">New Projects Coming Soon</h3>
-          <p class="text-base sm:text-lg muted-text max-w-2xl mx-auto mt-3 leading-relaxed">
-            Currently building new full-stack web applications, Laravel APIs, and client portals at DigiCoders. New verified projects will be added here soon.
-          </p>
-          
-          <div class="mt-8 flex flex-wrap items-center justify-center gap-4 text-xs font-mono">
-            <a href="#contact" class="btn-primary !py-3 !px-6 font-bold shadow-md shadow-blue-600/25">
-              <i class="fa-solid fa-paper-plane mr-1.5"></i>
-              <span>Discuss a New Project</span>
-            </a>
-            <!-- Discreet Subtle Lock (Zero hints - only for Abhay) -->
-            <button type="button" id="open-admin-btn" class="h-10 w-10 rounded-xl glass border border-theme body-text hover:border-blue-500 hover:text-blue-600 dark:hover:text-blue-400 transition-all cursor-pointer opacity-30 hover:opacity-100 grid place-items-center" aria-label="Owner Settings" title="Owner Settings">
-              <i class="fa-solid fa-shield-halved text-xs"></i>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" id="banner-add-project-btn" class="px-4 py-2 rounded-full bg-[#24875b] text-white text-[10px] font-black uppercase tracking-widest hover:opacity-90 cursor-pointer flex items-center gap-1.5">
+              <i class="fa-solid fa-plus"></i> Add Project
             </button>
           </div>
         </div>
 
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 7. SERVICES SECTION -->
-    <!-- ======================================================================= -->
-    <section id="services" class="py-24 sm:py-32 border-t border-theme section-alt">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        
-        <div class="text-center max-w-2xl mx-auto mb-16">
-          <span class="text-xs font-mono text-blue-600 dark:text-blue-400 uppercase tracking-widest font-bold">Services</span>
-          <h2 class="text-3xl sm:text-5xl font-extrabold heading-text mt-2">
-            What I <span class="text-accent">Build &amp; Offer.</span>
-          </h2>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          
-          <div class="glass p-7 rounded-2xl flex flex-col justify-between">
-            <div>
-              <div class="h-14 w-14 rounded-2xl bg-blue-600/10 text-blue-600 dark:text-blue-400 grid place-items-center text-2xl mb-6">
-                <i class="fa-solid fa-layer-group"></i>
-              </div>
-              <h3 class="text-xl font-bold heading-text mb-3">Full Stack Web Apps</h3>
-              <p class="text-xs sm:text-sm muted-text leading-relaxed">
-                Custom PHP &amp; Laravel applications with MySQL, user authentication, session security, and administrative CMS control.
-              </p>
-            </div>
-            <div class="mt-6 pt-4 border-t border-theme text-xs font-mono text-blue-600 dark:text-blue-400 font-bold">
-              PHP • Laravel • MySQL
-            </div>
-          </div>
-
-          <div class="glass p-7 rounded-2xl flex flex-col justify-between">
-            <div>
-              <div class="h-14 w-14 rounded-2xl bg-amber-500/10 text-amber-600 dark:text-amber-400 grid place-items-center text-2xl mb-6">
-                <i class="fa-solid fa-cart-shopping"></i>
-              </div>
-              <h3 class="text-xl font-bold heading-text mb-3">E-Commerce Platforms</h3>
-              <p class="text-xs sm:text-sm muted-text leading-relaxed">
-                Online stores with shopping carts, inventory management, dynamic price recalculation, and 1-click WhatsApp order dispatch.
-              </p>
-            </div>
-            <div class="mt-6 pt-4 border-t border-theme text-xs font-mono text-amber-600 dark:text-amber-400 font-bold">
-              Cart • Orders • WhatsApp Leads
-            </div>
-          </div>
-
-          <div class="glass p-7 rounded-2xl flex flex-col justify-between">
-            <div>
-              <div class="h-14 w-14 rounded-2xl bg-blue-600/10 text-blue-600 dark:text-blue-400 grid place-items-center text-2xl mb-6">
-                <i class="fa-solid fa-laptop-code"></i>
-              </div>
-              <h3 class="text-xl font-bold heading-text mb-3">Responsive Frontend</h3>
-              <p class="text-xs sm:text-sm muted-text leading-relaxed">
-                Mobile-first, lightning-fast UI built with semantic HTML5, CSS3, JavaScript, and Tailwind CSS with smooth micro-interactions.
-              </p>
-            </div>
-            <div class="mt-6 pt-4 border-t border-theme text-xs font-mono text-blue-600 dark:text-blue-400 font-bold">
-              HTML5 • CSS3 • Tailwind • JS
-            </div>
-          </div>
-
-          <div class="glass p-7 rounded-2xl flex flex-col justify-between">
-            <div>
-              <div class="h-14 w-14 rounded-2xl bg-amber-500/10 text-amber-600 dark:text-amber-400 grid place-items-center text-2xl mb-6">
-                <i class="fa-solid fa-database"></i>
-              </div>
-              <h3 class="text-xl font-bold heading-text mb-3">Database &amp; APIs</h3>
-              <p class="text-xs sm:text-sm muted-text leading-relaxed">
-                Relational MySQL schema design, query optimization, prepared statements, and clean JSON endpoints for integrations.
-              </p>
-            </div>
-            <div class="mt-6 pt-4 border-t border-theme text-xs font-mono text-amber-600 dark:text-amber-400 font-bold">
-              MySQL • RDBMS • REST APIs
-            </div>
-          </div>
-
+        <!-- Projects Grid (2 Flagship Projects) -->
+        <div id="projects-grid" class="grid grid-cols-1 md:grid-cols-2 gap-8">
+          <!-- Dynamically hydrated from assets/js/data.js by assets/js/main.js -->
         </div>
 
       </div>
     </section>
 
     <!-- ======================================================================= -->
-    <!-- 8. PROCESS: HOW WE'LL WORK TOGETHER -->
+    <!-- 7A. CERTIFICATIONS (PUBLIC VIEW + OWNER ONLY ADD/DELETE)                -->
     <!-- ======================================================================= -->
-    <section class="py-24 border-t border-theme">
-      <div class="max-w-7xl mx-auto px-5 md:px-8">
-        
-        <div class="text-center max-w-2xl mx-auto mb-16">
-          <span class="text-xs font-mono text-blue-600 dark:text-blue-400 uppercase tracking-widest font-bold">My Process</span>
-          <h2 class="text-3xl sm:text-5xl font-extrabold heading-text mt-2">
-            How I Work <span class="text-accent">With Clients.</span>
-          </h2>
-          <p class="muted-text text-sm sm:text-base mt-4">
-            A clear four-step process to plan, develop, and launch your project smoothly.
-          </p>
-        </div>
-
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-          
-          <div class="glass p-6 rounded-2xl relative">
-            <span class="text-4xl font-extrabold font-mono text-blue-600/30 dark:text-blue-400/30 block mb-3">01</span>
-            <h3 class="text-lg font-bold heading-text mb-2">Discover &amp; Plan</h3>
-            <p class="text-xs muted-text leading-relaxed">
-              Understanding your project goals, feature requirements, and user journeys to establish clear technical specs and milestones.
-            </p>
-          </div>
-
-          <div class="glass p-6 rounded-2xl relative">
-            <span class="text-4xl font-extrabold font-mono text-amber-600/30 dark:text-amber-400/30 block mb-3">02</span>
-            <h3 class="text-lg font-bold heading-text mb-2">Architecture &amp; DB</h3>
-            <p class="text-xs muted-text leading-relaxed">
-              Designing relational MySQL schemas, security controls, entity relationships, and API data structures.
-            </p>
-          </div>
-
-          <div class="glass p-6 rounded-2xl relative">
-            <span class="text-4xl font-extrabold font-mono text-blue-600/30 dark:text-blue-400/30 block mb-3">03</span>
-            <h3 class="text-lg font-bold heading-text mb-2">Develop &amp; Iterate</h3>
-            <p class="text-xs muted-text leading-relaxed">
-              Writing clean PHP, HTML, CSS &amp; JavaScript code with responsive layouts, interactive UI, and robust business logic.
-            </p>
-          </div>
-
-          <div class="glass p-6 rounded-2xl relative">
-            <span class="text-4xl font-extrabold font-mono text-blue-600/30 dark:text-blue-400/30 block mb-3">04</span>
-            <h3 class="text-lg font-bold heading-text mb-2">Test &amp; Deploy</h3>
-            <p class="text-xs muted-text leading-relaxed">
-              Rigorous cross-device testing, input validation, SQL injection prevention, and hosting deployment with clean documentation.
-            </p>
-          </div>
-
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 9. TESTIMONIALS SLIDER -->
-    <!-- ======================================================================= -->
-    <section class="py-24 border-t border-theme section-alt">
-      <div class="max-w-7xl mx-auto px-5 md:px-8">
-        
-        <div class="flex flex-col sm:flex-row sm:items-end justify-between gap-6 mb-12">
-          <div>
-            <span class="text-xs font-mono text-blue-600 dark:text-blue-400 uppercase tracking-widest font-bold">Client Reviews</span>
-            <h2 class="text-3xl sm:text-5xl font-extrabold heading-text mt-2">
-              Feedback From <span class="text-accent">Mentors &amp; Clients.</span>
+    <section id="certifications" class="relative bg-[#030303] py-24 px-6 overflow-hidden border-t border-white/5">
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-16 reveal-on-scroll">
+          <div class="text-center lg:text-left">
+            <span class="text-[#24875b] font-mono text-xs font-black tracking-[0.4em] uppercase mb-4 block">
+              Verified Credentials
+            </span>
+            <h2 class="text-4xl sm:text-7xl font-black text-white uppercase tracking-tight leading-none">
+              MY <span class="text-stroke-emerald">CERTIFICATES</span>
             </h2>
           </div>
 
+          <div class="flex items-center justify-center md:justify-end gap-2">
+            <button type="button" id="add-cert-open-btn" style="display: none;" class="px-5 py-2.5 rounded-full text-[10px] font-black uppercase tracking-widest bg-[#24875b] text-white hover:opacity-90 transition-all cursor-pointer flex items-center gap-1.5 shadow-lg">
+              <i class="fa-solid fa-plus"></i> Add Certificate
+            </button>
+            <button type="button" id="cert-owner-login-btn" title="Owner Login (Add / Edit Certificates)" aria-label="Owner Login for Certificates"
+                    class="px-4 py-2.5 rounded-full bg-white/5 border border-white/15 text-gray-300 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer flex items-center gap-1.5 text-[10px] font-black uppercase tracking-widest">
+              <i class="fa-solid fa-lock text-[#24875b]"></i> Owner Login
+            </button>
+          </div>
+        </div>
+
+        <!-- Prominent Owner Mode Bar for Certificates (Shown after Login) -->
+        <div id="owner-certs-banner" style="display: none;" class="mb-8 p-4 sm:p-5 rounded-2xl bg-[#24875b]/15 border border-[#24875b]/40 flex flex-wrap items-center justify-between gap-4">
           <div class="flex items-center gap-3">
-            <button id="test-prev-btn" class="h-10 w-10 rounded-full glass border border-theme hover:border-blue-500 body-text grid place-items-center cursor-pointer" aria-label="Previous review">
-              <i class="fa-solid fa-chevron-left text-xs"></i>
+            <span class="h-3 w-3 rounded-full bg-[#24875b] animate-pulse"></span>
+            <span class="text-xs sm:text-sm font-bold text-white">
+              Owner Mode Active — You can Add, Edit, or Delete any Certificate below.
+            </span>
+          </div>
+          <div class="flex flex-wrap items-center gap-2">
+            <button type="button" id="cert-banner-add-btn" class="px-4 py-2 rounded-full bg-[#24875b] text-white text-[10px] font-black uppercase tracking-widest hover:opacity-90 cursor-pointer flex items-center gap-1.5">
+              <i class="fa-solid fa-plus"></i> Add Certificate
             </button>
-            <button id="test-next-btn" class="h-10 w-10 rounded-full glass border border-theme hover:border-blue-500 body-text grid place-items-center cursor-pointer" aria-label="Next review">
-              <i class="fa-solid fa-chevron-right text-xs"></i>
+            <button type="button" id="cert-banner-logout-btn" class="px-4 py-2 rounded-full bg-red-500/15 border border-red-500/30 text-red-400 hover:bg-red-500 hover:text-white text-[10px] font-black uppercase tracking-widest cursor-pointer flex items-center gap-1.5 transition-all">
+              <i class="fa-solid fa-right-from-bracket"></i> Logout
             </button>
           </div>
         </div>
 
-        <div id="testimonials-track" class="flex gap-6 overflow-x-auto pb-4 scroll-smooth [scrollbar-width:none]">
-          <div class="w-full sm:w-[380px] shrink-0 glass p-8 rounded-2xl flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-1 text-amber-500 text-xs mb-4">
-                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-              </div>
-              <p class="text-sm body-text leading-relaxed italic mb-6">
-                &ldquo;Abhay consistently demonstrates strong grasp over PHP, Laravel and MySQL architecture. He rapidly implements complex user flows, cart mechanisms, and responsive UI components with clean code quality.&rdquo;
-              </p>
-            </div>
-            <div class="pt-4 border-t border-theme">
-              <p class="text-sm font-bold heading-text">DigiCoders Mentorship Team</p>
-              <p class="text-xs text-blue-600 dark:text-blue-400 font-mono mt-0.5">Senior Developer &amp; Project Lead, DigiCoders Technologies</p>
-            </div>
-          </div>
-
-          <div class="w-full sm:w-[380px] shrink-0 glass p-8 rounded-2xl flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-1 text-amber-500 text-xs mb-4">
-                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-              </div>
-              <p class="text-sm body-text leading-relaxed italic mb-6">
-                &ldquo;Abhay stands out with his practical approach to software engineering. His Food Delivery platform and database modeling displayed exceptional understanding of full-stack web development principles.&rdquo;
-              </p>
-            </div>
-            <div class="pt-4 border-t border-theme">
-              <p class="text-sm font-bold heading-text">Academic Project Reviewer</p>
-              <p class="text-xs text-blue-600 dark:text-blue-400 font-mono mt-0.5">Head of CS Department, Mahamaya Polytechnic</p>
-            </div>
-          </div>
-
-          <div class="w-full sm:w-[380px] shrink-0 glass p-8 rounded-2xl flex flex-col justify-between">
-            <div>
-              <div class="flex items-center gap-1 text-amber-500 text-xs mb-4">
-                <i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i>
-              </div>
-              <p class="text-sm body-text leading-relaxed italic mb-6">
-                &ldquo;Delivered our product catalogue and responsive cart ahead of deadline. Communication was polite, proactive, and prompt on WhatsApp. Highly recommended for PHP and frontend web work!&rdquo;
-              </p>
-            </div>
-            <div class="pt-4 border-t border-theme">
-              <p class="text-sm font-bold heading-text">Freelance Client Engagement</p>
-              <p class="text-xs text-blue-600 dark:text-blue-400 font-mono mt-0.5">E-Commerce Business Client</p>
-            </div>
-          </div>
-        </div>
-
-      </div>
-    </section>
-
-    <!-- ======================================================================= -->
-    <!-- 10. RESUME DOWNLOAD BANNER -->
-    <!-- ======================================================================= -->
-    <section class="py-16 border-t border-theme">
-      <div class="max-w-7xl mx-auto px-5 md:px-8">
-        <div class="glass rounded-3xl p-8 sm:p-12 relative overflow-hidden border border-blue-600/30">
-          <div class="grid grid-cols-1 lg:grid-cols-12 gap-8 items-center">
-            
-            <div class="lg:col-span-8 space-y-3 text-center lg:text-left">
-              <span class="px-3.5 py-1.5 rounded-full text-xs font-mono bg-blue-600/10 text-blue-600 dark:text-blue-400 border border-blue-600/20 inline-block font-bold">
-                <i class="fa-solid fa-file-contract mr-1"></i> Curriculum Vitae
-              </span>
-              <h2 class="text-2xl sm:text-4xl font-extrabold heading-text">
-                Looking for a Dedicated Full Stack Developer?
-              </h2>
-              <p class="text-sm muted-text max-w-xl mx-auto lg:mx-0">
-                Download my comprehensive CV covering my Diploma in Computer Science (Completed 2026), DigiCoders internship, and practical builds.
-              </p>
-            </div>
-
-            <div class="lg:col-span-4 flex flex-col sm:flex-row lg:flex-col gap-3 justify-center">
-              <a href="assets/resume.pdf" download="Abhay_Singh_Resume.pdf" class="btn-primary text-center justify-center">
-                <i class="fa-solid fa-download"></i> Download PDF Resume
-              </a>
-              <a href="https://wa.me/918423650158" target="_blank" rel="noopener" class="btn-secondary text-center justify-center">
-                <i class="fa-brands fa-whatsapp text-blue-600 dark:text-blue-400"></i> Quick Chat on WhatsApp
-              </a>
-            </div>
-
-          </div>
+        <div id="certificates-grid" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+          <!-- Dynamically hydrated from data.js + localStorage -->
         </div>
       </div>
     </section>
 
     <!-- ======================================================================= -->
-    <!-- 11. CONTACT SECTION (UPDATED: ESTIMATED BUDGET REMOVED + CLEAN OPTIONS) -->
+    <!-- 8. CONTACT FORM (DIRECT WHATSAPP REDIRECT WITH DETAILS)                 -->
     <!-- ======================================================================= -->
-    <section id="contact" class="py-24 sm:py-32 border-t border-theme section-alt">
-      <div class="max-w-7xl mx-auto px-6 sm:px-8 lg:px-12">
-        
-        <div class="max-w-3xl mb-14">
-          <span class="text-xs font-mono text-blue-600 dark:text-blue-400 uppercase tracking-widest font-bold">Contact</span>
-          <h2 class="text-4xl sm:text-6xl font-extrabold heading-text mt-2 leading-tight">
-            Let's Discuss <span class="text-accent">Your Next Project.</span>
+    <section id="contact" class="relative bg-[#030303] py-24 px-6 overflow-hidden border-t border-white/5">
+      <div class="absolute top-0 right-0 w-[400px] h-[400px] bg-[#24875b]/10 blur-[120px] rounded-full pointer-events-none"></div>
+
+      <div class="max-w-7xl mx-auto relative z-10">
+        <div class="mb-16 text-center lg:text-left reveal-on-scroll">
+          <span class="text-[#24875b] font-mono text-xs font-black tracking-[0.4em] uppercase mb-4 block">
+            Start a Project
+          </span>
+          <h2 class="text-5xl sm:text-8xl font-black text-white uppercase tracking-tighter leading-none">
+            CONTACT <span class="text-stroke-emerald">ME</span>
           </h2>
-          <p class="muted-text text-base sm:text-lg mt-4">
-            Have a project idea, need a PHP / Laravel developer, or looking to hire? Send me a message below — I will reply within 24 hours.
+          <p class="text-gray-400 text-sm sm:text-base mt-4 max-w-xl mx-auto lg:mx-0">
+            Select what you want to build, fill in your details, and send your message directly to my WhatsApp chat.
           </p>
         </div>
 
-        <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+        <div class="grid grid-cols-1 lg:grid-cols-12 gap-10 items-start">
           
-          <!-- Left: Contact Details & 24h Guarantee -->
-          <div class="lg:col-span-5 space-y-6">
-            
-            <div class="glass p-6 rounded-2xl border border-blue-600/30 bg-blue-600/[0.06]">
-              <div class="flex items-center gap-3 text-blue-600 dark:text-blue-400 font-bold text-base mb-2">
-                <span class="grid h-8 w-8 place-items-center rounded-lg bg-blue-600/20 text-blue-600 dark:text-blue-400">
-                  <i class="fa-solid fa-bolt"></i>
-                </span>
-                <span>24-Hour Reachout Guarantee</span>
+          <!-- Left: Direct Contact Info Cards -->
+          <div class="lg:col-span-5 space-y-4 reveal-on-scroll">
+            <div class="p-6 bg-[#0a0a0a] border border-white/10 rounded-3xl flex items-center gap-4 hover:border-[#24875b]/50 transition-all">
+              <div class="h-12 w-12 rounded-2xl bg-[#24875b]/15 text-[#24875b] flex items-center justify-center text-xl shrink-0">
+                <i class="fa-brands fa-whatsapp"></i>
               </div>
-              <p class="text-xs sm:text-sm body-text leading-relaxed">
-                Every inquiry received is reviewed personally. You are guaranteed a reply by email and WhatsApp within 24 hours.
+              <div>
+                <span class="text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold block">WhatsApp (Fastest Reply)</span>
+                <a href="https://wa.me/918423650158" target="_blank" rel="noopener" class="text-white font-black text-base hover:text-[#24875b] transition-colors">
+                  +91 8423650158
+                </a>
+              </div>
+            </div>
+
+            <div class="p-6 bg-[#0a0a0a] border border-white/10 rounded-3xl flex items-center gap-4 hover:border-[#24875b]/50 transition-all">
+              <div class="h-12 w-12 rounded-2xl bg-[#24875b]/15 text-[#24875b] flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-envelope"></i>
+              </div>
+              <div>
+                <span class="text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold block">Email Address</span>
+                <a href="mailto:abhayyverse@gmail.com" class="text-white font-black text-base hover:text-[#24875b] transition-colors break-all">
+                  abhayyverse@gmail.com
+                </a>
+              </div>
+            </div>
+
+            <div class="p-6 bg-[#0a0a0a] border border-white/10 rounded-3xl flex items-center gap-4 hover:border-[#24875b]/50 transition-all">
+              <div class="h-12 w-12 rounded-2xl bg-[#24875b]/15 text-[#24875b] flex items-center justify-center text-xl shrink-0">
+                <i class="fa-solid fa-location-dot"></i>
+              </div>
+              <div>
+                <span class="text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold block">Location</span>
+                <p class="text-white font-black text-base">Lucknow, U.P., India</p>
+              </div>
+            </div>
+
+            <div class="p-6 bg-[#24875b] rounded-3xl text-white shadow-xl">
+              <div class="flex items-center gap-2 mb-1">
+                <span class="w-2 h-2 rounded-full bg-white animate-pulse"></span>
+                <span class="text-[10px] font-mono uppercase tracking-widest font-bold">Quick Response</span>
+              </div>
+              <p class="text-sm font-bold leading-relaxed">
+                Fill out the form and click "Send on WhatsApp" — your full project details will open directly in my WhatsApp chatbox.
               </p>
             </div>
-
-            <div class="space-y-4">
-              <a href="mailto:abhayyverse@gmail.com" class="glass p-4 rounded-xl flex items-center gap-4 hover:border-blue-500 transition-colors block">
-                <span class="grid h-10 w-10 place-items-center rounded-lg bg-blue-600/10 text-blue-600 dark:text-blue-400 text-lg shrink-0">
-                  <i class="fa-solid fa-envelope"></i>
-                </span>
-                <div>
-                  <span class="block text-xs muted-text">Direct Email</span>
-                  <span class="text-sm font-bold heading-text">abhayyverse@gmail.com</span>
-                </div>
-              </a>
-
-              <a href="https://wa.me/918423650158" target="_blank" rel="noopener" class="glass p-4 rounded-xl flex items-center gap-4 hover:border-blue-500 transition-colors block">
-                <span class="grid h-10 w-10 place-items-center rounded-lg bg-blue-600/10 text-blue-600 dark:text-blue-400 text-lg shrink-0">
-                  <i class="fa-brands fa-whatsapp"></i>
-                </span>
-                <div>
-                  <span class="block text-xs muted-text">WhatsApp Dispatch</span>
-                  <span class="text-sm font-bold heading-text">+91 8423650158</span>
-                </div>
-              </a>
-
-              <div class="glass p-4 rounded-xl flex items-center gap-4">
-                <span class="grid h-10 w-10 place-items-center rounded-lg bg-amber-500/10 text-amber-600 dark:text-amber-400 text-lg shrink-0">
-                  <i class="fa-solid fa-location-dot"></i>
-                </span>
-                <div>
-                  <span class="block text-xs muted-text">Current Location</span>
-                  <span class="text-sm font-bold heading-text">Lucknow, Uttar Pradesh, India</span>
-                </div>
-              </div>
-            </div>
-
           </div>
 
-          <!-- Right: Interactive Contact Form (Without Budget Section) -->
-          <div class="lg:col-span-7">
-            <div class="glass p-8 sm:p-10 rounded-3xl border border-theme relative">
+          <!-- Right: Interactive Project Inquiry Form -->
+          <div class="lg:col-span-7 bg-[#0a0a0a] border border-white/10 rounded-[2.5rem] p-6 sm:p-10 shadow-2xl reveal-on-scroll">
+            <form id="whatsapp-contact-form" class="space-y-6">
               
-              <!-- Success Message Box -->
-              <div id="form-success-box" class="hidden mb-6 p-4 rounded-xl bg-blue-600/10 border border-blue-600/30 text-blue-700 dark:text-blue-300 text-sm flex items-center gap-3">
-                <i class="fa-solid fa-circle-check text-lg"></i>
-                <span>Thank you! Your inquiry was received. I will reach out within 24 hours.</span>
+              <!-- Service Selection Chips -->
+              <div>
+                <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-3">
+                  What do you want to get done? *
+                </label>
+                <input id="cf-service" type="hidden" value="Full-Stack Website" />
+                <div class="flex flex-wrap gap-2" id="service-chips">
+                  <button type="button" data-service="Full-Stack Website" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-[#24875b] border-[#24875b] text-white transition-all cursor-pointer">Full-Stack Website</button>
+                  <button type="button" data-service="E-Commerce Store" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer">E-Commerce Store</button>
+                  <button type="button" data-service="Business / Portfolio Website" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer">Business / Portfolio</button>
+                  <button type="button" data-service="Admin Panel & Database" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer">Admin Panel &amp; DB</button>
+                  <button type="button" data-service="Website Redesign / Bug Fix" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer">Redesign / Bug Fix</button>
+                  <button type="button" data-service="Other" class="service-chip px-4 py-2 rounded-full text-xs font-bold border bg-white/5 border-white/10 text-gray-400 hover:border-[#24875b] hover:text-[#24875b] transition-all cursor-pointer">Other</button>
+                </div>
               </div>
 
-              <form id="contact-form" class="space-y-5">
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                  <div>
-                    <label class="block text-xs font-mono uppercase muted-text mb-2 font-bold">Your Name *</label>
-                    <input type="text" id="name" required placeholder="Abhay Singh" class="w-full rounded-xl border border-theme card-bg px-4 py-3 text-sm body-text placeholder-slate-400 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 transition-all">
-                  </div>
-                  <div>
-                    <label class="block text-xs font-mono uppercase muted-text mb-2 font-bold">Your Email *</label>
-                    <input type="email" id="email" required placeholder="name@example.com" class="w-full rounded-xl border border-theme card-bg px-4 py-3 text-sm body-text placeholder-slate-400 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 transition-all">
-                  </div>
-                </div>
-
-                <div class="grid grid-cols-1 sm:grid-cols-2 gap-5">
-                  <div>
-                    <label class="block text-xs font-mono uppercase muted-text mb-2 font-bold">Phone / WhatsApp</label>
-                    <input type="tel" id="phone" placeholder="+91 9876543210" class="w-full rounded-xl border border-theme card-bg px-4 py-3 text-sm body-text placeholder-slate-400 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 transition-all">
-                  </div>
-                  <div>
-                    <label class="block text-xs font-mono uppercase muted-text mb-2 font-bold">Website / Project Type *</label>
-                    <select id="project_type" class="w-full rounded-xl border border-theme card-bg px-4 py-3 text-sm body-text focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 transition-all cursor-pointer">
-                      <option value="Static Website (Landing Page / Portfolio)">Static Website (Landing Page / Portfolio)</option>
-                      <option value="Dynamic Website (PHP & Laravel / Database Driven)">Dynamic Website (PHP &amp; Laravel / Database)</option>
-                      <option value="Informative / Business Corporate Website">Informative / Business Corporate Website</option>
-                      <option value="E-Commerce Storefront (Shopping Cart & Products)">E-Commerce Storefront (Shopping Cart &amp; Products)</option>
-                      <option value="Custom Web Application / Management Portal">Custom Web Application / Portal</option>
-                      <option value="Job / Full-Time / Internship Opportunity">Job / Full-Time / Internship Opportunity</option>
-                      <option value="Other / General Consultation">Other / General Consultation</option>
-                    </select>
-                  </div>
-                </div>
-
+              <!-- Name & Phone -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                 <div>
-                  <label class="block text-xs font-mono uppercase muted-text mb-2 font-bold">Project Details / Message *</label>
-                  <textarea id="message" rows="4" required placeholder="Tell me about your project, website goals, timeline, or requirements." class="w-full rounded-xl border border-theme card-bg px-4 py-3 text-sm body-text placeholder-slate-400 focus:border-blue-600 focus:outline-none focus:ring-2 focus:ring-blue-600/20 transition-all"></textarea>
+                  <label for="cf-name" class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Your Name *</label>
+                  <input id="cf-name" type="text" required placeholder="e.g. Rahul Verma"
+                         class="owner-input w-full bg-black border border-white/10 rounded-xl py-3 px-4 text-sm text-white focus:outline-none focus:border-[#24875b] transition-all" />
                 </div>
-
-                <div class="flex flex-col sm:flex-row gap-3 pt-2">
-                  <button type="submit" id="contact-submit-btn" class="btn-primary flex-1">
-                    <i class="fa-solid fa-paper-plane"></i>
-                    <span>Send Message</span>
-                  </button>
-                  <button type="button" id="contact-whatsapp-btn" class="btn-secondary btn-whatsapp">
-                    <i class="fa-brands fa-whatsapp text-lg"></i>
-                    <span>Direct WhatsApp</span>
-                  </button>
+                <div>
+                  <label for="cf-phone" class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Your Phone / WhatsApp *</label>
+                  <input id="cf-phone" type="tel" required placeholder="e.g. +91 9876543210"
+                         class="owner-input w-full bg-black border border-white/10 rounded-xl py-3 px-4 text-sm text-white focus:outline-none focus:border-[#24875b] transition-all" />
                 </div>
-              </form>
+              </div>
 
-            </div>
+              <!-- Email & Budget -->
+              <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <div>
+                  <label for="cf-email" class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Email (Optional)</label>
+                  <input id="cf-email" type="email" placeholder="you@example.com"
+                         class="owner-input w-full bg-black border border-white/10 rounded-xl py-3 px-4 text-sm text-white focus:outline-none focus:border-[#24875b] transition-all" />
+                </div>
+                <div>
+                  <label for="cf-budget" class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Estimated Budget</label>
+                  <select id="cf-budget"
+                          class="owner-input w-full bg-black border border-white/10 rounded-xl py-3 px-4 text-sm text-white focus:outline-none focus:border-[#24875b] transition-all">
+                    <option value="Let's Discuss">Let's Discuss</option>
+                    <option value="Under ₹5,000">Under ₹5,000</option>
+                    <option value="₹5,000 – ₹15,000">₹5,000 – ₹15,000</option>
+                    <option value="₹15,000 – ₹30,000">₹15,000 – ₹30,000</option>
+                    <option value="₹30,000+">₹30,000+</option>
+                  </select>
+                </div>
+              </div>
+
+              <!-- Project Details -->
+              <div>
+                <label for="cf-message" class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Project Details *</label>
+                <textarea id="cf-message" rows="3" required placeholder="Tell me about your website or project requirements..."
+                          class="owner-input w-full bg-black border border-white/10 rounded-xl py-3 px-4 text-sm text-white focus:outline-none focus:border-[#24875b] transition-all"></textarea>
+              </div>
+
+              <button type="submit"
+                      class="w-full py-4 rounded-full bg-[#24875b] text-white text-xs sm:text-sm font-black uppercase tracking-widest hover:opacity-95 hover:scale-[1.01] transition-all shadow-[0_0_30px_rgba(36,135,91,0.35)] flex items-center justify-center gap-2.5 cursor-pointer">
+                <i class="fa-brands fa-whatsapp text-lg"></i>
+                <span>Send Details on WhatsApp</span>
+                <i class="fa-solid fa-arrow-right text-xs"></i>
+              </button>
+            </form>
           </div>
 
         </div>
-
       </div>
     </section>
 
   </main>
 
-  <!-- ========================================================================= -->
-  <!-- FOOTER -->
-  <!-- ========================================================================= -->
-  <footer class="py-12 border-t border-theme section-alt text-xs muted-text">
-    <div class="max-w-7xl mx-auto px-5 md:px-8 flex flex-col sm:flex-row items-center justify-between gap-6">
-      <div class="flex items-center gap-3">
-        <span class="grid h-8 w-8 place-items-center rounded-lg bg-blue-600 text-white font-bold text-xs">AV</span>
-        <span class="body-text">© 2026 <strong>AbhayVerse</strong> (Abhay Singh). All rights reserved.</span>
+  <!-- ======================================================================= -->
+  <!-- 9. FOOTER                                                               -->
+  <!-- ======================================================================= -->
+  <footer class="relative bg-[#050505] pt-24 pb-10 px-6 border-t border-white/5 overflow-hidden">
+    <div class="absolute bottom-0 left-1/2 -translate-x-1/2 opacity-[0.025] select-none pointer-events-none whitespace-nowrap">
+      <h2 class="watermark-text text-[20vw] font-black text-white leading-none">ABHAYVERSE</h2>
+    </div>
+
+    <div class="max-w-7xl mx-auto relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-16 mb-20">
+        
+        <div class="lg:col-span-6 space-y-8 text-center lg:text-left">
+          <h2 class="text-4xl sm:text-6xl font-black text-white leading-tight uppercase tracking-tighter italic">
+            Let's work <br />
+            <span class="text-stroke-emerald">together.</span>
+          </h2>
+          <div class="flex flex-col sm:flex-row gap-4 sm:gap-6 justify-center lg:justify-start">
+            <a href="mailto:abhayyverse@gmail.com"
+               class="bg-[#24875b] text-white px-10 py-4 rounded-full font-black uppercase tracking-widest text-xs sm:text-sm hover:scale-105 transition-all shadow-[0_0_30px_rgba(36,135,91,0.3)] text-center">
+              Send Email
+            </a>
+            <a href="https://wa.me/918423650158" target="_blank" rel="noopener"
+               class="bg-white/5 border border-white/10 text-white px-10 py-4 rounded-full font-black uppercase tracking-widest text-xs sm:text-sm hover:border-[#24875b] transition-all text-center">
+              WhatsApp Me
+            </a>
+          </div>
+        </div>
+
+        <div class="lg:col-span-6 grid grid-cols-2 sm:grid-cols-3 gap-10">
+          <div class="space-y-4">
+            <h4 class="text-[#24875b] font-black text-[10px] uppercase tracking-widest">Connect</h4>
+            <ul class="space-y-2">
+              <li><a href="https://linkedin.com/in/abhayyverse" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#24875b] transition-colors text-sm font-bold uppercase tracking-tighter">LinkedIn</a></li>
+              <li><a href="https://github.com/mrrobin911" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#24875b] transition-colors text-sm font-bold uppercase tracking-tighter">GitHub</a></li>
+              <li><a href="mailto:abhayyverse@gmail.com" class="text-gray-500 hover:text-[#24875b] transition-colors text-sm font-bold uppercase tracking-tighter">Email</a></li>
+              <li><a href="https://wa.me/918423650158" target="_blank" rel="noopener" class="text-gray-500 hover:text-[#24875b] transition-colors text-sm font-bold uppercase tracking-tighter">WhatsApp</a></li>
+            </ul>
+          </div>
+
+          <div class="space-y-4">
+            <h4 class="text-[#24875b] font-black text-[10px] uppercase tracking-widest">Links</h4>
+            <ul class="space-y-2 text-sm font-bold uppercase tracking-tighter">
+              <li><a href="#home" class="text-gray-500 hover:text-[#24875b] transition-colors">Home</a></li>
+              <li><a href="#about" class="text-gray-500 hover:text-[#24875b] transition-colors">About</a></li>
+              <li><a href="#experience" class="text-gray-500 hover:text-[#24875b] transition-colors">Experience</a></li>
+              <li><a href="#projects" class="text-gray-500 hover:text-[#24875b] transition-colors">Projects</a></li>
+              <li><a href="resume.html" target="_blank" class="text-gray-500 hover:text-[#24875b] transition-colors">Resume</a></li>
+            </ul>
+          </div>
+
+          <div class="col-span-2 sm:col-span-1 space-y-4">
+            <h4 class="text-[#24875b] font-black text-[10px] uppercase tracking-widest">Location</h4>
+            <p class="text-gray-500 text-sm font-bold uppercase tracking-tighter leading-relaxed">
+              Lucknow, U.P., India <br />
+              Remote &amp; Onsite
+            </p>
+          </div>
+        </div>
+
       </div>
 
-      <div class="flex items-center gap-6">
-        <a href="#home" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Home</a>
-        <a href="#about" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">About</a>
-        <a href="#education" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Education</a>
-        <a href="#projects" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Projects</a>
-        <a href="#contact" class="hover:text-blue-600 dark:hover:text-blue-400 transition-colors">Contact</a>
-      </div>
-
-      <div class="flex items-center gap-4 text-sm">
-        <a href="https://github.com/abhayyverse" target="_blank" rel="noopener" class="hover:text-blue-600 dark:hover:text-blue-400" aria-label="GitHub"><i class="fa-brands fa-github"></i></a>
-        <a href="https://linkedin.com/in/abhayyverse" target="_blank" rel="noopener" class="hover:text-blue-600 dark:hover:text-blue-400" aria-label="LinkedIn"><i class="fa-brands fa-linkedin"></i></a>
-        <a href="https://wa.me/918423650158" target="_blank" rel="noopener" class="hover:text-blue-400" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+      <div class="pt-10 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-6">
+        <p class="text-gray-600 text-[9px] font-black uppercase tracking-[0.4em] text-center md:text-left">
+          ABHAYVERSE • ABHAY SINGH. ALL RIGHTS RESERVED.
+        </p>
+        <div class="flex items-center gap-2">
+          <div class="w-2 h-2 rounded-full bg-[#24875b] animate-pulse"></div>
+          <span class="text-[#24875b] text-[9px] font-black uppercase tracking-widest">Available for hire</span>
+        </div>
       </div>
     </div>
   </footer>
 
-  <!-- ========================================================================= -->
-  <!-- FLOATING ACTION BUTTONS (PERMANENT THEME TOGGLE & WHATSAPP) -->
-  <!-- ========================================================================= -->
-  <div class="floating-actions">
-    <!-- Floating Theme Switcher (Permanent - Always Accessible) -->
-    <button class="fab fab-theme theme-toggle-btn" aria-label="Toggle Theme" title="Toggle Theme (Light / Dark)">
-      <i class="fa-solid fa-moon"></i>
-    </button>
-    <!-- Direct WhatsApp Float -->
-    <a href="https://wa.me/918423650158" target="_blank" rel="noopener" class="fab fab-whatsapp" aria-label="Chat on WhatsApp" title="Chat on WhatsApp">
-      <i class="fa-brands fa-whatsapp"></i>
-    </a>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- PROJECT DETAILS MODAL -->
-  <!-- ========================================================================= -->
-  <div id="project-modal" class="modal-overlay">
-    <div class="modal-card relative p-6 sm:p-8">
-      <button id="modal-close-btn" class="absolute top-4 right-4 h-9 w-9 rounded-full bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 body-text grid place-items-center transition-colors cursor-pointer" aria-label="Close modal">
-        <i class="fa-solid fa-xmark text-base"></i>
+  <!-- ======================================================================= -->
+  <!-- 9. PROJECT DETAILS MODAL                                                -->
+  <!-- ======================================================================= -->
+  <div id="project-modal" class="modal-backdrop fixed inset-0 z-[500] bg-black/95 backdrop-blur-2xl overflow-y-auto p-4 sm:p-10 flex items-center justify-center">
+    <div class="max-w-3xl w-full bg-[#0a0a0a] border border-white/10 rounded-[2.5rem] p-6 sm:p-12 relative shadow-2xl my-auto">
+      <button id="modal-close-btn" type="button" aria-label="Close modal"
+              class="absolute top-6 right-6 h-10 w-10 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#24875b] hover:border-[#24875b] flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
       </button>
-      <div id="project-modal-content">
-        <!-- Rendered dynamically by assets/js/main.js -->
-      </div>
+      <div id="project-modal-content"></div>
     </div>
   </div>
 
-  <!-- ========================================================================= -->
-  <!-- ADMIN SECURITY PIN MODAL (ENCRYPTED VERIFICATION - ABHAY ONLY) -->
-  <!-- ========================================================================= -->
-  <div id="admin-pin-modal" class="modal-overlay">
-    <div class="modal-card relative p-6 sm:p-8 max-w-md w-full">
-      <button id="admin-pin-close-btn" class="absolute top-4 right-4 h-9 w-9 rounded-full bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 body-text grid place-items-center transition-colors cursor-pointer" aria-label="Close">
-        <i class="fa-solid fa-xmark text-base"></i>
-      </button>
-
-      <div class="text-center mb-6">
-        <div class="inline-flex items-center justify-center w-12 h-12 rounded-2xl bg-rose-500/10 text-rose-500 mb-3 text-xl">
-          <i class="fa-solid fa-lock"></i>
-        </div>
-        <h3 class="text-xl font-bold heading-text">Owner Access Restricted</h3>
-        <p class="text-xs text-rose-500 dark:text-rose-400 mt-1 font-bold">
-          ⚠️ You can't access it like that!
-        </p>
-        <p class="text-xs muted-text mt-1.5 leading-relaxed">
-          This portal is strictly restricted to portfolio owner (Abhay Singh). Enter your private authorization key to proceed.
-        </p>
-      </div>
-
-      <form id="admin-pin-form" class="space-y-4">
-        <div>
-          <label class="block text-xs font-mono uppercase muted-text mb-1.5 font-bold">Owner Authorization Key</label>
-          <div class="relative">
-            <input type="password" id="admin-pin-input" placeholder="Enter authorization key..." class="w-full rounded-xl border border-theme bg-white dark:bg-neutral-900 px-4 py-2.5 text-sm body-text focus:border-blue-500 focus:outline-none transition-all" required autofocus autocomplete="off">
-            <button type="button" id="toggle-pin-visibility" class="absolute right-3 top-1/2 -translate-y-1/2 text-slate-400 hover:text-blue-400 text-xs font-mono">
-              <i class="fa-solid fa-eye"></i>
-            </button>
-          </div>
-          <p id="admin-pin-error" class="hidden text-xs text-rose-500 font-bold mt-2 p-2.5 rounded-lg bg-rose-500/10 border border-rose-500/20 flex items-center gap-2">
-            <i class="fa-solid fa-circle-exclamation shrink-0"></i>
-            <span>Access Denied: You can't access it like that! Invalid authorization key.</span>
-          </p>
-        </div>
-
-        <div class="flex items-center gap-3 pt-2">
-          <button type="button" id="admin-pin-cancel-btn" class="btn-secondary !py-2.5 !px-4 text-xs flex-1 text-center justify-center cursor-pointer">
-            Cancel
-          </button>
-          <button type="submit" id="admin-pin-submit-btn" class="btn-primary !py-2.5 !px-4 text-xs flex-1 text-center justify-center font-bold cursor-pointer">
-            <i class="fa-solid fa-unlock"></i>
-            <span>Authenticate</span>
-          </button>
-        </div>
-      </form>
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- ADD NEW PROJECT & VISITOR LOGS MODAL (OWNER ACCESS GRANTED) -->
-  <!-- ========================================================================= -->
-  <div id="add-project-modal" class="modal-overlay">
-    <div class="modal-card relative p-6 sm:p-8 max-w-2xl w-full max-h-[90vh] overflow-y-auto">
-      <button id="add-project-close-btn" class="absolute top-4 right-4 h-9 w-9 rounded-full bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 body-text grid place-items-center transition-colors cursor-pointer" aria-label="Close">
-        <i class="fa-solid fa-xmark text-base"></i>
-      </button>
-
-      <!-- Owner Header & Tab Navigation -->
-      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pb-4 border-b border-theme">
-        <div class="flex items-center gap-3">
-          <div class="h-10 w-10 rounded-xl bg-blue-600/10 text-blue-400 grid place-items-center text-lg">
-            <i class="fa-solid fa-shield-halved"></i>
-          </div>
-          <div>
-            <h3 class="text-xl font-bold heading-text">Abhay's Owner Dashboard</h3>
-            <p class="text-xs text-blue-400 font-mono">Authenticated Management Portal</p>
-          </div>
-        </div>
-
-        <!-- Dashboard Tabs -->
-        <div class="flex items-center gap-1.5 p-1 rounded-xl bg-black/5 dark:bg-white/5 border border-theme self-start sm:self-auto">
-          <button type="button" id="tab-add-project" class="admin-tab-btn active">
-            <i class="fa-solid fa-folder-plus mr-1"></i> Add Project
-          </button>
-          <button type="button" id="tab-visitor-logs" class="admin-tab-btn">
-            <i class="fa-solid fa-users mr-1"></i> Visitor Logs (<span id="admin-visitor-count">0</span>)
-          </button>
-        </div>
-      </div>
-
-      <!-- Tab 1: Add Project Form -->
-      <div id="owner-project-tab" class="space-y-4">
-        <form id="add-project-form" class="space-y-4">
-          <!-- Preset Image Selector -->
-          <div>
-            <label class="block text-xs font-mono uppercase muted-text mb-1 font-bold">Quick Image Presets</label>
-            <div class="grid grid-cols-2 sm:grid-cols-4 gap-2 text-xs">
-              <button type="button" class="preset-img-btn p-2 rounded-lg border border-theme text-left hover:border-blue-500 transition-colors" data-img="https://images.unsplash.com/photo-1555396273-367ea4eb4db5?w=900&auto=format&fit=crop&q=80">
-                <span class="font-bold block">🍔 Food App</span>
-                <span class="text-[10px] muted-text">Ordering &amp; Menu</span>
-              </button>
-              <button type="button" class="preset-img-btn p-2 rounded-lg border border-theme text-left hover:border-blue-500 transition-colors" data-img="https://images.unsplash.com/photo-1472851294608-062f824d29cc?w=900&auto=format&fit=crop&q=80">
-                <span class="font-bold block">🛒 E-Commerce</span>
-                <span class="text-[10px] muted-text">Cart &amp; Products</span>
-              </button>
-              <button type="button" class="preset-img-btn p-2 rounded-lg border border-theme text-left hover:border-blue-500 transition-colors" data-img="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=900&auto=format&fit=crop&q=80">
-                <span class="font-bold block">📊 Admin SaaS</span>
-                <span class="text-[10px] muted-text">Dashboard &amp; Data</span>
-              </button>
-              <button type="button" class="preset-img-btn p-2 rounded-lg border border-theme text-left hover:border-blue-500 transition-colors" data-img="https://images.unsplash.com/photo-1484480974693-6ca0a78fb36b?w=900&auto=format&fit=crop&q=80">
-                <span class="font-bold block">📋 Web App</span>
-                <span class="text-[10px] muted-text">CRUD Engine</span>
-              </button>
-            </div>
-            <input type="url" id="new-p-image" required placeholder="Image URL (Click a preset above or paste custom URL)" class="w-full mt-2 rounded-lg border border-theme bg-white dark:bg-neutral-900 px-3.5 py-2 text-xs body-text focus:border-blue-500 focus:outline-none transition-all">
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label class="block text-xs font-mono uppercase muted-text mb-1 font-bold">Project Title *</label>
-              <input type="text" id="new-p-title" required placeholder="e.g. Smart Campus Management System" class="w-full rounded-lg border border-theme bg-white dark:bg-neutral-900 px-3.5 py-2 text-sm body-text focus:border-blue-500 focus:outline-none transition-all">
-            </div>
-            <div>
-              <label class="block text-xs font-mono uppercase muted-text mb-1 font-bold">Category *</label>
-              <select id="new-p-category" required class="w-full rounded-lg border border-theme bg-white dark:bg-neutral-900 px-3.5 py-2 text-sm body-text focus:border-blue-500 focus:outline-none transition-all">
-                <option value="PHP & Laravel">PHP &amp; Laravel</option>
-                <option value="PHP & MySQL">PHP &amp; MySQL</option>
-                <option value="Frontend & JavaScript">Frontend &amp; JavaScript</option>
-                <option value="Full-Stack Web App">Full-Stack Web App</option>
-              </select>
-            </div>
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label class="block text-xs font-mono uppercase muted-text mb-1 font-bold">Subtitle / Tagline *</label>
-              <input type="text" id="new-p-subtitle" required placeholder="e.g. Student Portal with Attendance & Fees" class="w-full rounded-lg border border-theme bg-white dark:bg-neutral-900 px-3.5 py-2 text-xs body-text focus:border-blue-500 focus:outline-none transition-all">
-            </div>
-            <div>
-              <label class="block text-xs font-mono uppercase muted-text mb-1 font-bold">Badge Tag</label>
-              <input type="text" id="new-p-badge" placeholder="e.g. Featured Build, Client Portal" value="Live Build" class="w-full rounded-lg border border-theme bg-white dark:bg-neutral-900 px-3.5 py-2 text-xs body-text focus:border-blue-500 focus:outline-none transition-all">
-            </div>
-          </div>
-
-          <div>
-            <label class="block text-xs font-mono uppercase muted-text mb-1 font-bold">Technologies (Comma separated) *</label>
-            <input type="text" id="new-p-tech" required placeholder="e.g. PHP 8, Laravel 12, MySQL, JavaScript, Tailwind CSS" class="w-full rounded-lg border border-theme bg-white dark:bg-neutral-900 px-3.5 py-2 text-xs body-text focus:border-blue-500 focus:outline-none transition-all">
-          </div>
-
-          <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
-            <div>
-              <label class="block text-xs font-mono uppercase muted-text mb-1 font-bold">GitHub Repository URL</label>
-              <input type="url" id="new-p-github" placeholder="https://github.com/abhayyverse/your-repo" class="w-full rounded-lg border border-theme bg-white dark:bg-neutral-900 px-3.5 py-2 text-xs body-text focus:border-blue-500 focus:outline-none transition-all">
-            </div>
-            <div>
-              <label class="block text-xs font-mono uppercase muted-text mb-1 font-bold">Live Demo / Preview URL</label>
-              <input type="url" id="new-p-live" placeholder="https://yourproject.live or repository link" class="w-full rounded-lg border border-theme bg-white dark:bg-neutral-900 px-3.5 py-2 text-xs body-text focus:border-blue-500 focus:outline-none transition-all">
-            </div>
-          </div>
-
-          <div>
-            <label class="block text-xs font-mono uppercase muted-text mb-1 font-bold">Detailed Description *</label>
-            <textarea id="new-p-desc" required rows="3" placeholder="Describe the purpose of the application, architecture, and problems solved..." class="w-full rounded-lg border border-theme bg-white dark:bg-neutral-900 px-3.5 py-2 text-sm body-text focus:border-blue-500 focus:outline-none transition-all"></textarea>
-          </div>
-
-          <div>
-            <label class="block text-xs font-mono uppercase muted-text mb-1 font-bold">Key Features (One per line or comma-separated)</label>
-            <textarea id="new-p-features" rows="2" placeholder="User authentication with role guards&#10;Dynamic cart with instant checkout&#10;Relational MySQL schema with indexed queries" class="w-full rounded-lg border border-theme bg-white dark:bg-neutral-900 px-3.5 py-2 text-xs body-text focus:border-blue-500 focus:outline-none transition-all"></textarea>
-          </div>
-
-          <div class="flex flex-col sm:flex-row gap-3 pt-2">
-            <button type="button" id="add-project-cancel-btn" class="btn-secondary !py-2.5 !px-5 text-center justify-center cursor-pointer">
-              Cancel
-            </button>
-            <button type="submit" id="add-project-submit-btn" class="btn-primary flex-1 text-center justify-center font-bold cursor-pointer">
-              <i class="fa-solid fa-plus"></i>
-              <span>Add Project to Portfolio</span>
-            </button>
-          </div>
-        </form>
-      </div>
-
-      <!-- Tab 2: Live Visitor Logs (Captured Visits) -->
-      <div id="owner-visitors-tab" class="hidden space-y-4">
-        <div class="flex items-center justify-between pb-2 border-b border-theme">
-          <p class="text-xs muted-text">
-            List of users and visitors who loaded your portfolio or checked in with their name:
-          </p>
-          <button type="button" id="clear-visitor-logs-btn" class="text-[11px] font-mono text-rose-500 hover:text-rose-400 underline cursor-pointer">
-            <i class="fa-solid fa-trash mr-1"></i> Clear Logs
-          </button>
-        </div>
-
-        <div id="visitor-logs-list" class="space-y-2.5 max-h-96 overflow-y-auto pr-1">
-          <!-- Dynamically populated by assets/js/main.js -->
-        </div>
-      </div>
-
-    </div>
-  </div>
-
-  <!-- ========================================================================= -->
-  <!-- VISITOR IDENTIFICATION & WELCOME WIDGET -->
-  <!-- ========================================================================= -->
-  <div id="visitor-card" class="fixed bottom-6 left-6 z-40 max-w-xs sm:max-w-sm w-full transition-all duration-500 translate-y-32 opacity-0 pointer-events-none">
-    <div class="glass p-4 sm:p-5 rounded-2xl border border-theme shadow-2xl relative">
-      <button id="close-visitor-card" class="absolute top-3 right-3 h-6 w-6 rounded-full bg-black/5 dark:bg-white/5 hover:bg-black/10 dark:hover:bg-white/10 body-text grid place-items-center text-xs transition-colors cursor-pointer" aria-label="Close">
+  <!-- ======================================================================= -->
+  <!-- 9B. OWNER LOGIN MODAL (PASSWORD PROTECTED)                              -->
+  <!-- ======================================================================= -->
+  <div id="owner-login-modal" class="modal-backdrop fixed inset-0 z-[550] bg-black/95 backdrop-blur-2xl p-4 flex items-center justify-center">
+    <div id="owner-login-card" class="max-w-md w-full bg-[#0a0a0a] border border-white/10 rounded-[2.5rem] p-8 relative shadow-2xl">
+      <button id="login-modal-close-btn" type="button" aria-label="Close login modal"
+              class="absolute top-6 right-6 h-9 w-9 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#24875b] flex items-center justify-center transition-all cursor-pointer">
         <i class="fa-solid fa-xmark"></i>
       </button>
 
-      <div class="flex items-center gap-3 mb-2.5">
-        <span class="grid h-9 w-9 place-items-center rounded-xl bg-blue-600/10 text-blue-400 text-base">
-          <i class="fa-solid fa-hand-wave"></i>
-        </span>
+      <div class="flex items-center gap-3 mb-6">
+        <div class="h-11 w-11 rounded-2xl bg-[#24875b]/20 text-[#24875b] flex items-center justify-center text-lg border border-[#24875b]/30">
+          <i class="fa-solid fa-shield-halved"></i>
+        </div>
         <div>
-          <h4 class="text-sm font-bold heading-text">Welcome to AbhayVerse!</h4>
-          <span id="visitor-badge-id" class="text-[10px] font-mono text-blue-400">Visitor ID: Loading...</span>
+          <h3 class="text-white text-lg font-black uppercase tracking-tight">Owner Login</h3>
+          <p id="owner-login-subtitle" class="text-gray-400 text-xs">Enter your password to unlock</p>
         </div>
       </div>
 
-      <p class="text-xs muted-text mb-3 leading-relaxed">
-        Let Abhay know you visited! Enter your name or company:
-      </p>
+      <form id="owner-login-form" class="space-y-4">
+        <div>
+          <label for="owner-password-input" class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-2">
+            Password
+          </label>
+          <div class="relative">
+            <input id="owner-password-input" type="password" required autocomplete="current-password"
+                   placeholder="Enter owner password..."
+                   class="owner-input w-full bg-black border border-white/10 rounded-2xl py-3.5 pl-4 pr-12 text-sm text-white focus:outline-none focus:border-[#24875b] transition-all" />
+            <button type="button" id="toggle-password-visibility" aria-label="Show or hide password"
+                    class="absolute right-3.5 top-1/2 -translate-y-1/2 text-gray-400 hover:text-[#24875b] cursor-pointer">
+              <i id="password-eye-icon" class="fa-regular fa-eye text-sm"></i>
+            </button>
+          </div>
+          <p id="owner-login-error" class="hidden text-xs text-red-400 font-semibold mt-2"></p>
+        </div>
 
-      <form id="visitor-checkin-form" class="space-y-2">
-        <div class="flex items-center gap-2">
-          <input type="text" id="visitor-name-input" placeholder="Your Name / Company (e.g. Rahul, HR)" required class="flex-1 rounded-xl border border-theme bg-white dark:bg-neutral-900 px-3 py-2 text-xs body-text focus:border-blue-500 focus:outline-none transition-all">
-          <button type="submit" class="px-3.5 py-2 rounded-xl bg-blue-600 hover:bg-blue-600 text-white font-bold text-xs shrink-0 transition-colors cursor-pointer">
-            <i class="fa-solid fa-paper-plane mr-1"></i> Say Hi
+        <button type="submit" id="owner-login-submit"
+                class="w-full py-3.5 rounded-full bg-[#24875b] text-white text-xs font-black uppercase tracking-widest hover:opacity-90 transition-all shadow-lg cursor-pointer">
+          Unlock Project Manager
+        </button>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- 9C. ADD NEW PROJECT MODAL (OWNER ONLY)                                  -->
+  <!-- ======================================================================= -->
+  <div id="add-project-modal" class="modal-backdrop fixed inset-0 z-[550] bg-black/95 backdrop-blur-2xl overflow-y-auto p-4 sm:p-8 flex items-center justify-center">
+    <div class="max-w-2xl w-full bg-[#0a0a0a] border border-white/10 rounded-[2.5rem] p-6 sm:p-10 relative shadow-2xl my-auto">
+      <button id="add-modal-close-btn" type="button" aria-label="Close add project modal"
+              class="absolute top-6 right-6 h-10 w-10 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#24875b] flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="mb-6">
+        <span class="text-[#24875b] font-mono text-[10px] font-black uppercase tracking-[0.3em]">Owner Panel</span>
+        <h3 id="project-modal-title" class="text-white text-2xl sm:text-3xl font-black uppercase tracking-tight mt-1">Add New Project</h3>
+      </div>
+
+      <form id="add-project-form" class="space-y-4">
+        <input id="proj-edit-id" type="hidden" value="" />
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Project Title *</label>
+            <input id="proj-title" type="text" required placeholder="e.g. Student Portal"
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          </div>
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Category *</label>
+            <select id="proj-category" required
+                    class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]">
+              <option value="PHP & Laravel">PHP &amp; Laravel</option>
+              <option value="Frontend & JavaScript">Frontend &amp; JavaScript</option>
+              <option value="Full-Stack">Full-Stack</option>
+            </select>
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Badge Label</label>
+            <input id="proj-badge" type="text" placeholder="e.g. Web App, SaaS"
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          </div>
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Subtitle</label>
+            <input id="proj-subtitle" type="text" placeholder="Short one-line summary"
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Description *</label>
+          <textarea id="proj-description" rows="2" required placeholder="What does this project do?"
+                    class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]"></textarea>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Key Features (comma separated)</label>
+            <input id="proj-features" type="text" placeholder="User login, Admin panel, Fast search"
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          </div>
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Technologies (comma separated) *</label>
+            <input id="proj-tech" type="text" required placeholder="PHP 8, MySQL, Tailwind CSS"
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          </div>
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-3 gap-4">
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Image URL (optional)</label>
+            <input id="proj-image" type="url" placeholder="https://..."
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          </div>
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">GitHub URL</label>
+            <input id="proj-github" type="url" placeholder="https://github.com/mrrobin911/..."
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          </div>
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Live Demo URL</label>
+            <input id="proj-live" type="url" placeholder="https://..."
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center justify-between gap-3 pt-4 border-t border-white/10">
+          <button type="button" id="toggle-change-pass-btn" class="text-[11px] font-mono text-gray-400 hover:text-[#24875b] underline cursor-pointer">
+            Change Owner Password
+          </button>
+          <button type="submit" class="px-8 py-3 rounded-full bg-[#24875b] text-white text-xs font-black uppercase tracking-widest hover:opacity-90 transition-all shadow-lg cursor-pointer">
+            Save Project
           </button>
         </div>
       </form>
 
-      <div id="visitor-confirmed-box" class="hidden mt-2.5 p-2.5 rounded-xl bg-blue-600/10 border border-blue-600/30 text-blue-400 text-xs flex items-center justify-between">
-        <div class="flex items-center gap-2">
-          <i class="fa-solid fa-circle-check"></i>
-          <span>Check-in logged! Thank you.</span>
+      <!-- Change Password Mini Panel (Inside Owner Modal) -->
+      <form id="change-password-form" class="hidden mt-6 pt-5 border-t border-white/10 space-y-3">
+        <p class="text-xs font-bold text-[#24875b] uppercase tracking-wider">Set New Owner Password</p>
+        <div class="flex flex-col sm:flex-row gap-3">
+          <input id="new-owner-password" type="password" minlength="6" required placeholder="New password (min 6 chars)"
+                 class="owner-input flex-1 bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          <button type="submit" class="px-6 py-2.5 rounded-xl bg-white/10 border border-white/15 text-white text-xs font-bold uppercase hover:border-[#24875b] cursor-pointer">
+            Update Password
+          </button>
         </div>
-        <a id="visitor-wa-ping-link" href="#" target="_blank" rel="noopener" class="text-[11px] font-mono font-bold underline hover:text-blue-300">
-          WhatsApp ping <i class="fa-solid fa-arrow-right"></i>
-        </a>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- 9D. CERTIFICATE PREVIEW MODAL (PUBLIC)                                  -->
+  <!-- ======================================================================= -->
+  <div id="cert-preview-modal" class="modal-backdrop fixed inset-0 z-[550] bg-black/95 backdrop-blur-2xl overflow-y-auto p-4 sm:p-10 flex items-center justify-center">
+    <div class="max-w-3xl w-full bg-[#0a0a0a] border border-white/10 rounded-[2.5rem] p-6 sm:p-10 relative shadow-2xl my-auto">
+      <button id="cert-preview-close-btn" type="button" aria-label="Close certificate preview"
+              class="absolute top-6 right-6 h-10 w-10 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#24875b] flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+      <div id="cert-preview-content"></div>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- 9E. ADD CERTIFICATE MODAL (OWNER ONLY)                                  -->
+  <!-- ======================================================================= -->
+  <div id="add-cert-modal" class="modal-backdrop fixed inset-0 z-[550] bg-black/95 backdrop-blur-2xl overflow-y-auto p-4 sm:p-8 flex items-center justify-center">
+    <div class="max-w-xl w-full bg-[#0a0a0a] border border-white/10 rounded-[2.5rem] p-6 sm:p-10 relative shadow-2xl my-auto">
+      <button id="add-cert-close-btn" type="button" aria-label="Close add certificate modal"
+              class="absolute top-6 right-6 h-10 w-10 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#24875b] flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="mb-6">
+        <span class="text-[#24875b] font-mono text-[10px] font-black uppercase tracking-[0.3em]">Owner Only</span>
+        <h3 id="cert-modal-title" class="text-white text-2xl font-black uppercase tracking-tight mt-1">Add Certificate</h3>
+      </div>
+
+      <form id="add-cert-form" class="space-y-4">
+        <input id="cert-edit-id" type="hidden" value="" />
+        <div>
+          <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Certificate Title *</label>
+          <input id="cert-title" type="text" required placeholder="e.g. Laravel Web Development"
+                 class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Issued By *</label>
+            <input id="cert-issuer" type="text" required placeholder="e.g. DigiCoders / Coursera"
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          </div>
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Credential ID (Optional)</label>
+            <input id="cert-id" type="text" placeholder="e.g. CERT-2026-01"
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Skills Learned (comma separated)</label>
+          <input id="cert-skills" type="text" placeholder="PHP, Laravel, MySQL, REST API"
+                 class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+        </div>
+
+        <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Upload Certificate Photo</label>
+            <input id="cert-file" type="file" accept="image/*"
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2 px-3 text-xs text-gray-300 file:mr-3 file:py-1 file:px-3 file:rounded-full file:border-0 file:text-[10px] file:font-bold file:bg-[#24875b] file:text-white cursor-pointer" />
+          </div>
+          <div>
+            <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Or Image URL</label>
+            <input id="cert-image-url" type="url" placeholder="https://..."
+                   class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+          </div>
+        </div>
+
+        <div>
+          <label class="block text-[10px] font-mono uppercase tracking-widest text-gray-400 font-bold mb-1.5">Verify Link (Optional)</label>
+          <input id="cert-url" type="url" placeholder="https://..."
+                 class="owner-input w-full bg-black border border-white/10 rounded-xl py-2.5 px-3.5 text-sm text-white focus:outline-none focus:border-[#24875b]" />
+        </div>
+
+        <div class="pt-3 flex justify-end">
+          <button type="submit" class="px-8 py-3 rounded-full bg-[#24875b] text-white text-xs font-black uppercase tracking-widest hover:opacity-90 transition-all shadow-lg cursor-pointer">
+            Save Certificate
+          </button>
+        </div>
+      </form>
+    </div>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- 9F. VISITOR INSIGHTS & NOTIFICATION LOG MODAL (OWNER ONLY)              -->
+  <!-- ======================================================================= -->
+  <div id="visitor-log-modal" class="modal-backdrop fixed inset-0 z-[550] bg-black/95 backdrop-blur-2xl overflow-y-auto p-4 sm:p-8 flex items-center justify-center">
+    <div class="max-w-3xl w-full bg-[#0a0a0a] border border-white/10 rounded-[2.5rem] p-6 sm:p-10 relative shadow-2xl my-auto">
+      <button id="visitor-log-close-btn" type="button" aria-label="Close visitor log"
+              class="absolute top-6 right-6 h-10 w-10 rounded-full bg-white/5 border border-white/10 text-gray-400 hover:text-[#24875b] flex items-center justify-center transition-all cursor-pointer">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+
+      <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-4 mb-6 pr-10">
+        <div>
+          <span class="text-[#24875b] font-mono text-[10px] font-black uppercase tracking-[0.3em]">Owner Analytics</span>
+          <h3 class="text-white text-2xl font-black uppercase tracking-tight mt-1">Visitor Activity &amp; Alerts</h3>
+        </div>
+        <div class="flex items-center gap-2">
+          <button type="button" id="toggle-email-alerts-btn" class="px-4 py-2 rounded-full bg-[#24875b]/15 border border-[#24875b]/30 text-[#24875b] text-[10px] font-black uppercase tracking-widest cursor-pointer">
+            Email Alerts: ON
+          </button>
+          <button type="button" id="clear-visitor-logs-btn" class="px-4 py-2 rounded-full bg-red-500/10 border border-red-500/25 text-red-400 text-[10px] font-black uppercase tracking-widest hover:bg-red-500 hover:text-white transition-all cursor-pointer">
+            Clear
+          </button>
+        </div>
+      </div>
+
+      <p class="text-xs text-gray-400 mb-5 leading-relaxed">
+        Every time a visitor opens your website, their visit time, device, browser, screen size, timezone, and referrer are logged here and sent as an email alert to <strong class="text-white">abhayyverse@gmail.com</strong>.
+      </p>
+
+      <div id="visitor-log-list" class="space-y-3 max-h-[340px] overflow-y-auto pr-1 no-scrollbar">
+        <!-- Populated dynamically -->
       </div>
     </div>
   </div>
 
   <!-- Toast Notification -->
   <div id="toast" class="toast-notification">
-    <i class="fa-solid fa-circle-check text-blue-400 text-lg"></i>
-    <span id="toast-message">Project added successfully!</span>
+    <i class="fa-solid fa-circle-check text-[#24875b] text-base"></i>
+    <span id="toast-message">Done!</span>
+  </div>
+
+  <!-- ======================================================================= -->
+  <!-- 10. BACK TO TOP BUTTON & FLOATING AI ASSISTANT (A-ASSISTANT)            -->
+  <!-- ======================================================================= -->
+  <button id="back-to-top-btn" type="button" aria-label="Scroll back to top" title="Back to Top"
+          class="fixed bottom-24 right-6 h-12 w-12 rounded-2xl bg-[#0a0a0a]/90 backdrop-blur-md border border-white/15 text-white hover:border-[#24875b] hover:text-[#24875b] shadow-xl z-[390] flex items-center justify-center opacity-0 pointer-events-none translate-y-4 transition-all duration-300 cursor-pointer">
+    <i class="fa-solid fa-arrow-up text-sm"></i>
+  </button>
+
+  <button id="assistant-toggle-btn" type="button" aria-label="Open Assistant"
+          class="fixed bottom-6 right-6 bg-[#24875b] text-white p-4 rounded-2xl shadow-[0_0_25px_rgba(36,135,91,0.5)] z-[400] border border-white/20 hover:scale-105 active:scale-95 transition-all cursor-pointer">
+    <i id="assistant-toggle-icon" class="fa-regular fa-message text-xl"></i>
+  </button>
+
+  <div id="assistant-panel" class="hidden fixed bottom-24 right-4 w-[calc(100%-2rem)] max-w-[350px] h-[480px] bg-[#0a0a0a] rounded-[2.5rem] shadow-2xl border border-white/10 flex flex-col z-[400] overflow-hidden">
+    <!-- Header -->
+    <div class="p-5 border-b border-white/5 bg-white/5 flex justify-between items-center">
+      <div class="flex items-center gap-3">
+        <div class="w-8 h-8 rounded-full bg-[#24875b] flex items-center justify-center">
+          <i class="fa-solid fa-robot text-sm text-white"></i>
+        </div>
+        <div>
+          <h3 class="text-white text-sm font-black uppercase tracking-widest">A-Assistant</h3>
+          <div class="flex items-center gap-1.5">
+            <span class="w-1.5 h-1.5 rounded-full bg-green-500 animate-pulse"></span>
+            <span class="text-[8px] text-gray-400 font-bold uppercase">Online &amp; Ready</span>
+          </div>
+        </div>
+      </div>
+      <button id="assistant-close-btn" type="button" class="text-gray-400 hover:text-[#24875b] cursor-pointer">
+        <i class="fa-solid fa-xmark text-base"></i>
+      </button>
+    </div>
+
+    <!-- Messages -->
+    <div id="assistant-messages" class="flex-grow p-5 overflow-y-auto space-y-4 no-scrollbar"></div>
+
+    <!-- Input -->
+    <div class="p-4 bg-white/5 border-t border-white/5">
+      <div class="relative flex items-center">
+        <input id="assistant-input" type="text" placeholder="Ask about Abhay's work..."
+               class="w-full bg-black border border-white/10 rounded-full py-3 pl-5 pr-12 text-sm text-white focus:outline-none focus:border-[#24875b] transition-all" />
+        <button id="assistant-send-btn" type="button" aria-label="Send message"
+                class="absolute right-2 h-8 w-8 bg-[#24875b] text-white rounded-full flex items-center justify-center hover:scale-110 transition-all cursor-pointer">
+          <i class="fa-solid fa-arrow-turn-down rotate-90 text-xs"></i>
+        </button>
+      </div>
+    </div>
   </div>
 
   <!-- Scripts -->
-  <script src="assets/js/data.js"></script>
-  <script src="assets/js/main.js"></script>
+  <script src="assets/js/data.js?v=8"></script>
+  <script src="assets/js/main.js?v=8"></script>
 </body>
 </html>
